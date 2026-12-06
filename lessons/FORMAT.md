@@ -124,18 +124,10 @@ The page finds the PDF at `worksheets/<Module>/<worksheet>`, a relative path. `<
 
 #### When the PDF is not available
 
-The `worksheets/` folder is not published, so the online version has no PDFs. In that case the panel shows the credit line and the note "The worksheet isn't included in the online version." It shows no viewer and no links.
+If the PDF is missing, the panel shows the credit line and the note "The worksheet isn't included in the online version." It shows no viewer and no links.
 
-- On a local server (`localhost`, `127.0.0.1`), the page checks for the PDF when the student clicks **Open worksheet**. It reads the folder listing first, so a missing file adds no error to the console. A server with no folder listing gets a request for the file instead. If the file is missing, the page shows the note.
-- On any other host, the page skips the check and shows the note at once, with no request.
-
-```json
-{
-  "worksheet": "worksheet-1.pdf",
-  "chapters": [{ "title": "...", "summary": "...", "source": "Section 2", "keyPoints": ["..."], "sampleAnswers": [] }],
-  "drills": [{ "question": "...", "source": "Section 2, Exercise 3", "sampleAnswer": "...", "whatToSay": "..." }]
-}
-```
+- On a local server (`localhost`, `127.0.0.1`), the page checks for the PDF when the student clicks **Open worksheet**. It reads the folder listing first, so a missing file adds no error to the console. A server with no folder listing gets a request for the file instead.
+- On a published site, the page opens the file without a check. Commit every PDF a lesson names, or the viewer shows the server's not-found page.
 
 ### Finding the worksheet
 

@@ -292,7 +292,7 @@ function countFor(mode) {
 
 function start(data, manifest, id) {
   lesson = data;
-  worksheet = { status: canProbeWorksheets() && lessonModule ? "closed" : "missing" };
+  worksheet = { status: lessonModule ? "closed" : "missing" };
   practiceDrills = data.drills.filter((drill) => drill.parts);
   scoringIndex = data.chapters.findIndex((chapter) => chapter.criteria);
 
@@ -499,7 +499,8 @@ function sourceNote(item) {
   return item.source ? el("p", { class: "source", text: `From ${lesson.worksheet}, ${item.source}` }) : null;
 }
 
-// Worksheet PDFs live in worksheets/<Module>/ and are not published online, so the page only looks for one on a local server.
+// Worksheet PDFs live in worksheets/<Module>/. A local server can list a folder, so the page checks there first.
+// A published site has no folder listing, so the page just opens the file.
 function canProbeWorksheets() {
   return ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
 }
@@ -529,7 +530,7 @@ async function worksheetExists() {
 async function openWorksheet() {
   worksheet = { status: "checking" };
   render();
-  const found = await worksheetExists();
+  const found = canProbeWorksheets() ? await worksheetExists() : true;
   worksheet = { status: found ? "open" : "missing" };
   render();
 }

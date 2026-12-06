@@ -32,4 +32,4 @@ git commit -m "feat(lessons): add <lesson name>"
 git push
 ```
 
-`transcripts/`, `worksheets/` and `shots/` are git-ignored. Keep them local.
+`transcripts/` and `shots/` are git-ignored. Keep them local. Commit new worksheet PDFs with their lessons.

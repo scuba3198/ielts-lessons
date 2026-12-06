@@ -17,7 +17,7 @@ home.css          Homepage styles
 fonts/            Self-hosted fonts
 lessons/          One JSON file per lesson, plus index.json and FORMAT.md
 transcripts/      Source transcripts (local only, not published)
-worksheets/       Worksheet PDFs, by module (local only, not published)
+worksheets/       Worksheet PDFs, by module
 ```
 
 Every path in the site is relative, so it works from a subpath such as `/ielts-lessons/`.
@@ -39,4 +39,4 @@ Then open http://localhost:5190/.
 3. Reload the page. A problem in the file is listed on the lesson page.
 4. Commit and push. GitHub Pages republishes from `main`.
 
-`lessons/FORMAT.md` also covers the optional `worksheet` and `credit` fields. Worksheet PDFs show in the lesson page only on a local server. The published site shows the credit line and a note that the worksheet is not included.
+`lessons/FORMAT.md` also covers the optional `worksheet` and `credit` fields. Worksheet PDFs open in the lesson page from `worksheets/<Module>/`, so commit the PDF with the lesson.
