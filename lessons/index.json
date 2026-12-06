@@ -1,0 +1,12 @@
+[
+  { "id": "part1-overview", "module": "speaking" },
+  { "id": "part2-speaking", "module": "speaking" },
+  { "id": "part2-objects-events", "module": "speaking" },
+  { "id": "part2-activities-favorites", "module": "speaking" },
+  { "id": "part2-unusual-part3-strategy", "module": "speaking" },
+  { "id": "part2-band7-describe-a-person", "module": "speaking" },
+  { "id": "reading-introduction", "module": "reading" },
+  { "id": "reading-02-gap-fill", "module": "reading" },
+  { "id": "reading-03-true-false-not-given", "module": "reading" },
+  { "id": "reading-04-paragraph-headings", "module": "reading" }
+]
