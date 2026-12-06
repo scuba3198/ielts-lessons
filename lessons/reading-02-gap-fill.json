@@ -1,0 +1,257 @@
+{
+  "title": "Basic Exam Techniques and Gap Fill Questions",
+  "part": "Reading Lesson 2",
+  "worksheet": "2-Gap-fill-reading-practice-2.pdf",
+  "credit": { "author": "Simon", "source": "IELTS-Simon's video course" },
+  "passages": {
+    "moss": "A Useful Plant\n\nMosses are small flowerless plants that usually grow in dense green clumps, in damp and shady locations. The individual plants are usually composed of simple, one-cell thick leaves, covering a thin stem that supports them. At certain times they produce thin stalks topped with capsules containing spores. They are typically 1–10 centimetres tall, though some species are much larger, like Dawsonia, the tallest moss in the world, which can grow to 50 cm in height.\n\nSpecies of moss can be classed as growing on: rocks, exposed mineral soil, disturbed soils, acid soil, calcareous soil, cliff seeps and waterfall spray areas, stream sides, shaded humusy soil, downed logs, burnt stumps, tree trunk bases, upper tree trunks, and tree branches or in bogs. While mosses often grow on trees as epiphytes, they are never parasitic on the tree.\n\nMoss is often considered a weed in grass lawns, but is deliberately encouraged to grow under aesthetic principles exemplified by Japanese gardening. In old temple gardens, for example, moss can be added to carpet a forest scene, as it is thought to add a sense of calm, age and stillness. Moss is also used in bonsai to cover the soil and enhance the impression of age.\n\nThere is a substantial market in mosses gathered from the wild. The uses for intact moss are principally in the florist trade and for home decoration. Decaying moss in the genus Sphagnum is also the major component of peat, which is \"mined\" for use as a fuel, as a horticultural soil additive, and in smoking malt in the production of Scotch whisky.\n\nSome Sphagnum mosses can absorb up to 20 times their own weight in water. In World War I, Sphagnum mosses were used as first-aid dressings on soldiers' wounds, as these mosses were said to absorb liquids three times faster than cotton, to retain liquids better, and to distribute liquids uniformly throughout themselves, as well as being cooler, softer and less irritating than cotton. It was also claimed that they have mild antibacterial properties."
+  },
+  "chapters": [
+    {
+      "title": "Key Exam Techniques",
+      "summary": "Go from the title straight to the first question, underline keywords, and search for them in the passage. Time is a big problem in the IELTS Reading test, so these techniques save it.",
+      "keyPoints": [
+        "Don't read the passage first. Read the title and go straight to the first question.",
+        "Underline keywords in the question, then search for those words in the passage and underline them too.",
+        "Read that part of the passage carefully and write the answer on the answer sheet.",
+        "Read at normal speed from the beginning of the passage until you find the answer. Then keep reading at normal speed below it for the next question.",
+        "Only skim or scan for names or numbers. A normal word like \"buy\" may appear as \"purchase\".",
+        "If a question is difficult, miss it, keep going to the end of the test, and return to it later.",
+        "The two most important techniques are underlining keywords in the question and finding them in the passage. This is the keyword technique."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Types of Gap-Fill Questions",
+      "summary": "There are four types of gap fill question. For all of them you find the answers with the keyword technique, and the answers normally come in order in the passage.",
+      "keyPoints": [
+        "Type 1: fill the gaps with words from the passage to complete the sentence.",
+        "Type 2: fill the gaps to label a diagram.",
+        "Type 3: fill the gaps with words from a list or a box.",
+        "Type 4: fill the gaps in a table.",
+        "Start with question one, even if it is lower down on the diagram. Check the word limit in the instruction, such as no more than two words for each gap.",
+        "With a box, you look for keywords twice: first in the passage, then in the box. If the passage word, such as damp, is not in the box, choose the synonym, moist.",
+        "Each separate gap fill section had its answers in order in the passage."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Study Tip",
+      "summary": "When you finish a reading exercise at home, make a keyword table. The more you get used to finding keywords, the better you will get at IELTS Reading.",
+      "keyPoints": [
+        "Make a keyword table with keywords in the questions in one column and similar words in the passage in the next column.",
+        "Examples from this lesson: shaded and shady, moist and damp, not classed as and never parasitic, seen as and considered.",
+        "Even if they are easy keywords, make a note of them."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Worksheet practice: A Useful Plant",
+      "summary": "The worksheet gives a 13-question gap-fill exercise on one passage, with a diagram, a summary with a box of words, and a table.",
+      "source": "Pages 1 to 4",
+      "keyPoints": [
+        "Questions 1 to 4: complete each label on the diagram with NO MORE THAN TWO WORDS from the passage.",
+        "Questions 5 to 9: complete the summary using words from the box: dense, species, weeds, aesthetic, moist, sense, qualities, age, carpet, parasites.",
+        "Questions 10 to 13: complete the table using NO MORE THAN ONE WORD from the passage to fill each gap.",
+        "Answers: 1. one-cell, 2. thin, 3. spores, 4. 1, 10, 5. moist, 6. parasites, 7. weeds, 8. qualities, 9. carpet, 10. intact, 11. soil, 12. whisky, 13. wounds."
+      ],
+      "sampleAnswers": []
+    }
+  ],
+  "drills": [
+    {
+      "type": "true-false",
+      "group": "Exam techniques",
+      "question": "You should read the whole passage first.",
+      "answer": false,
+      "explanation": "Don't read the passage first. Read the title and go straight to the first question. You waste time otherwise."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Exam techniques",
+      "question": "Read the title and go straight to the first ____.",
+      "answers": ["question"],
+      "explanation": "Instead of reading the passage, just read the title and go straight to the first question."
+    },
+    {
+      "type": "choice",
+      "group": "Exam techniques",
+      "question": "How should you read the passage?",
+      "options": ["As quickly as possible", "At normal speed", "Only the first sentence of each paragraph"],
+      "answer": 1,
+      "explanation": "Read at normal speed from the beginning of the passage until you find the answer. Students who read too quickly miss most of the answers."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Exam techniques",
+      "question": "Only skim or scan for names or ____.",
+      "answers": ["numbers"],
+      "explanation": "Only skim or scan if you are looking for very easy words, which are just names or numbers, such as the year 1999."
+    },
+    {
+      "type": "true-false",
+      "group": "Exam techniques",
+      "question": "You should skim or scan for most words, such as \"buy\".",
+      "answer": false,
+      "explanation": "Don't skim or scan for most words. The passage may use \"purchase\" instead of \"buy\". Just read at normal speed."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Exam techniques",
+      "question": "As soon as you feel that one question is difficult and you can't find the answer, ____ it.",
+      "answers": ["miss"],
+      "explanation": "Miss it and keep going. Get to the end of the test, then return to the questions that you missed."
+    },
+    {
+      "type": "choice",
+      "group": "Exam techniques",
+      "question": "Which technique does the teacher call the keyword technique?",
+      "options": [
+        "Reading the whole passage twice",
+        "Underlining keywords in the question, then searching for those words in the passage",
+        "Skimming the passage for the answers"
+      ],
+      "answer": 1,
+      "explanation": "Number four, underline keywords in the question, then search for those words in the passage. It is the main way that you find answers."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Gap fill example",
+      "question": "Mosses are normally found in ____ with sufficient moisture and shelter from sunlight.",
+      "answers": ["locations"],
+      "explanation": "The passage says mosses usually grow \"in damp and shady locations\", which means the same as sufficient moisture and shelter from sunlight."
+    },
+    {
+      "type": "choice",
+      "group": "Types of gap fill",
+      "question": "How many types of gap fill question does the teacher describe?",
+      "options": ["3", "4", "5"],
+      "answer": 1,
+      "explanation": "There are four: words from the passage, a diagram, words from a list or box, and a table."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Types of gap fill",
+      "question": "For gap fill questions, you can normally find the answers in ____ in the passage.",
+      "answers": ["order"],
+      "explanation": "For gap fill questions, you can normally find the answers in order in the passage."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Diagram question",
+      "question": "The leaves of mosses are one ____ thick.",
+      "answers": ["cell"],
+      "explanation": "The passage says the plants are composed of simple one cell thick leaves. One cell describes how thick the leaves are."
+    },
+    {
+      "type": "choice",
+      "group": "Box question",
+      "question": "The passage says mosses grow in damp and shady locations. Which word from the box fits \"Mosses grow in ____, shaded locations\"?",
+      "options": ["moist", "parasites", "weeds", "carpet"],
+      "answer": 0,
+      "explanation": "Damp wasn't in the box, so you find the closest word, which is moist. It is a synonym: wet, damp, moist."
+    },
+    {
+      "type": "true-false",
+      "group": "Box question",
+      "question": "When mosses grow on trees, they are classed as parasites.",
+      "answer": false,
+      "explanation": "The passage says that while mosses often grow on trees as epiphytes, they are never parasitic on a tree. The answer in the sentence is that they are not classed as parasites."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Table question",
+      "question": "Wild moss for the florist trade and home decoration must be ____.",
+      "answers": ["intact"],
+      "explanation": "The uses for intact moss are principally in the florist trade and for home decoration. Intact means it is in one piece."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Study tip",
+      "question": "When you practise at home, make a keyword ____ with keywords in the questions and similar words in the passage.",
+      "answers": ["table"],
+      "explanation": "Make a keyword table. The more you get used to finding keywords, the better you will get at IELTS Reading."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Worksheet practice",
+      "question": "Mosses grow in ____, shaded locations on rocks, soil, wood or in bogs.",
+      "answers": ["moist"],
+      "explanation": "Answer 5 is moist. The passage says mosses grow \"in damp and shady locations\", and moist is the word in the box.",
+      "passage": "moss",
+      "source": "Questions 5 to 9, summary"
+    },
+    {
+      "type": "gap-fill",
+      "group": "Worksheet practice",
+      "question": "When mosses grow on trees, they are not classed as ____, but when they grow on lawns, they are typically seen as (7)_____.",
+      "answers": ["parasites"],
+      "explanation": "Answer 6 is parasites. The passage says \"they are never parasitic on the tree\".",
+      "passage": "moss",
+      "source": "Questions 5 to 9, summary"
+    },
+    {
+      "type": "gap-fill",
+      "group": "Worksheet practice",
+      "question": "When mosses grow on trees, they are not classed as (6)_____, but when they grow on lawns, they are typically seen as ____.",
+      "answers": ["weeds"],
+      "explanation": "Answer 7 is weeds. The passage says \"Moss is often considered a weed in grass lawns\".",
+      "passage": "moss",
+      "source": "Questions 5 to 9, summary"
+    },
+    {
+      "type": "gap-fill",
+      "group": "Worksheet practice",
+      "question": "Japanese gardeners believe that moss has special ____, and it is often used as a (9)_____ in temple gardens.",
+      "answers": ["qualities"],
+      "explanation": "Answer 8 is qualities. The passage says moss \"is thought to add a sense of calm, age and stillness\".",
+      "passage": "moss",
+      "source": "Questions 5 to 9, summary"
+    },
+    {
+      "type": "gap-fill",
+      "group": "Worksheet practice",
+      "question": "Japanese gardeners believe that moss has special (8)_____, and it is often used as a ____ in temple gardens.",
+      "answers": ["carpet"],
+      "explanation": "Answer 9 is carpet. The passage says \"moss can be added to carpet a forest scene\".",
+      "passage": "moss",
+      "source": "Questions 5 to 9, summary"
+    },
+    {
+      "type": "gap-fill",
+      "group": "Worksheet practice",
+      "question": "Wild moss for the florist trade and home decoration must be ____.",
+      "answers": ["intact"],
+      "explanation": "Answer 10 is intact. The passage says \"The uses for intact moss are principally in the florist trade and for home decoration\".",
+      "passage": "moss",
+      "source": "Questions 10 to 13, table"
+    },
+    {
+      "type": "gap-fill",
+      "group": "Worksheet practice",
+      "question": "Decaying Sphagnum is used as a component of peat for fuel, horticultural ____ and (12)………. production.",
+      "answers": ["soil"],
+      "explanation": "Answer 11 is soil. The passage says peat is used \"as a horticultural soil additive\".",
+      "passage": "moss",
+      "source": "Questions 10 to 13, table"
+    },
+    {
+      "type": "gap-fill",
+      "group": "Worksheet practice",
+      "question": "Decaying Sphagnum is used as a component of peat for fuel, horticultural (11)………. and ____ production.",
+      "answers": ["whisky"],
+      "explanation": "Answer 12 is whisky. The passage says peat is used \"in smoking malt in the production of Scotch whisky\".",
+      "passage": "moss",
+      "source": "Questions 10 to 13, table"
+    },
+    {
+      "type": "gap-fill",
+      "group": "Worksheet practice",
+      "question": "Some Sphagnum species were used to dress ____ during the First World War.",
+      "answers": ["wounds"],
+      "explanation": "Answer 13 is wounds. The passage says Sphagnum mosses \"were used as first-aid dressings on soldiers' wounds\".",
+      "passage": "moss",
+      "source": "Questions 10 to 13, table"
+    }
+  ]
+}

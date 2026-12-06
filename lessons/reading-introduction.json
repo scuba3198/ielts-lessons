@@ -1,0 +1,140 @@
+{
+  "title": "IELTS Reading: Introduction",
+  "part": "Introduction",
+  "chapters": [
+    {
+      "title": "What the Reading test asks of you",
+      "summary": "These lessons are relevant for both the academic and the general test. The test lasts 1 hour, and you answer 40 questions about passages you read.",
+      "keyPoints": [
+        "These lessons are relevant for both the academic and the general test.",
+        "The Reading test lasts 1 hour.",
+        "You have to answer 40 questions.",
+        "Your job is to read some passages, some texts or articles.",
+        "Then you answer the questions about the information in those passages."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Reading comprehension",
+      "summary": "This type of exercise is called a reading comprehension. Comprehension means understanding, so the task is: do you understand what you are reading?",
+      "keyPoints": [
+        "This type of exercise is called a reading comprehension.",
+        "Comprehension means understanding.",
+        "The task is: do you understand what you are reading?",
+        "IELTS reading is testing your understanding of written English."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Reading is a vocabulary test",
+      "summary": "The teacher often tells students that IELTS reading is a vocabulary test. To find the right answer, you have to understand the words in the passage and the words in the questions.",
+      "keyPoints": [
+        "IELTS reading is a vocabulary test.",
+        "To understand the passage and the questions, you have to understand the words in the passage and the words in those questions.",
+        "If you understand the words that you are reading, you will probably find the right answer.",
+        "If your vocabulary level is not good enough, it will be difficult to find the answers.",
+        "IELTS reading tests your knowledge of vocabulary and your ability to find the right words that answer the questions."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "How this course works",
+      "summary": "This course focuses on exam technique. The aim is to make you a bit more confident with every lesson, so you know exactly what to do in the exam.",
+      "keyPoints": [
+        "The lessons focus on exam technique.",
+        "We look in detail at the IELTS reading test and at example questions.",
+        "We work on all the different types of questions: true, false, not given, multiple choice, gap fill, paragraph matching, and more.",
+        "The aim is to give you the most effective techniques to do the questions and answer them quickly without wasting time.",
+        "The aim is to make you a bit more confident and a bit better prepared with every lesson.",
+        "By the end of the course you should be ready to go and know exactly what you need to do in the exam."
+      ],
+      "sampleAnswers": []
+    }
+  ],
+  "drills": [
+    {
+      "type": "true-false",
+      "group": "The test",
+      "question": "The Reading test lasts 1 hour.",
+      "answer": true,
+      "explanation": "The test lasts 1 hour."
+    },
+    {
+      "type": "choice",
+      "group": "The test",
+      "question": "How many questions do you answer in the Reading test?",
+      "options": ["20", "30", "40", "50"],
+      "answer": 2,
+      "explanation": "You have to answer 40 questions."
+    },
+    {
+      "type": "true-false",
+      "group": "The test",
+      "question": "These lessons are only for the academic test.",
+      "answer": false,
+      "explanation": "The lessons are relevant for both the academic and the general test."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Comprehension",
+      "question": "Comprehension means ____.",
+      "answers": ["understanding"],
+      "explanation": "Comprehension means understanding. The task is: do you understand what you are reading?"
+    },
+    {
+      "type": "choice",
+      "group": "Comprehension",
+      "question": "What is IELTS reading testing?",
+      "options": [
+        "Your understanding of written English",
+        "How fast you speak English",
+        "How well you write essays",
+        "How much you remember"
+      ],
+      "answer": 0,
+      "explanation": "IELTS reading is testing your understanding of written English."
+    },
+    {
+      "type": "true-false",
+      "group": "Vocabulary",
+      "question": "To find the answer, you only need to understand the words in the passage.",
+      "answer": false,
+      "explanation": "You have to understand the words in the passage and the words in the questions."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Vocabulary",
+      "question": "If you understand the ____, you will probably find the right answer.",
+      "answers": ["vocabulary", "words"],
+      "explanation": "If you understand the words that you are reading, you will probably find the right answer."
+    },
+    {
+      "type": "choice",
+      "group": "Vocabulary",
+      "question": "What happens if your vocabulary level is not good enough?",
+      "options": [
+        "It is difficult to find the answers",
+        "You get more time",
+        "The questions become easier",
+        "You can skip the passage"
+      ],
+      "answer": 0,
+      "explanation": "If your vocabulary level is not good enough, it will be difficult to find the answers."
+    },
+    {
+      "type": "choice",
+      "group": "This course",
+      "question": "Which of these is a question type you will practise?",
+      "options": ["Cue card", "True, false, not given", "Essay task", "Picture description"],
+      "answer": 1,
+      "explanation": "The course covers true, false, not given, multiple choice, gap fill, and paragraph matching."
+    },
+    {
+      "type": "gap-fill",
+      "group": "This course",
+      "question": "The aim is to answer the questions quickly without wasting ____.",
+      "answers": ["time"],
+      "explanation": "The aim is to give you the most effective techniques to answer quickly without wasting time."
+    }
+  ]
+}

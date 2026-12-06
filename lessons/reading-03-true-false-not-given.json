@@ -1,0 +1,319 @@
+{
+  "title": "True / False / Not Given and Yes / No / Not Given",
+  "part": "Reading Lesson 3",
+  "passages": {
+    "sanitation": "Paragraph 1: The first sanitation systems were built in the prehistoric Middle East, in the south-east of the modern country of Iran near Zabol. An inverted siphon system, along with glass covered clay pipes, was used for the first time in the palaces of Crete, Greece. It is still in working condition, after about 3000 years.\n\nParagraph 2: Higher population densities required more complex sewer collection and conveyance systems to maintain sanitary conditions in crowded cities. The ancient cities of Harappa and Mohenjo-daro of the Indus Valley civilisation constructed complex networks of brick-lined sewage drains from around 2600 BC and also had outdoor flush toilets connected to this network. The urban areas of the Indus Valley civilisation provided public and private baths, sewage was disposed through underground drains built with precisely laid bricks, and a sophisticated water management system with numerous reservoirs was established.\n\nParagraph 3: Roman towns and garrisons in the United Kingdom between 46 BC and 400 AD had complex sewer networks sometimes constructed out of hollowed-out elm logs, which were shaped so that they butted together with the down-stream pipe providing a socket for the upstream pipe.\n\nParagraph 4: In some cities, including Rome, Istanbul (Constantinople) and Fustat, networked ancient sewer systems continue to function today as collection systems for those cities' modernised sewer systems. Instead of flowing to a river or the sea, the pipes have been re-routed to modern sewer treatment facilities.\n\nParagraph 5: This basic system remained in place with little positive change, until the 16th century, when Sir John Harington invented the first flush toilet as a device for Queen Elizabeth I (his godmother) that released wastes into cesspools. Despite this innovation, most cities did not have a functioning sewer system before the Industrial era, relying instead on nearby rivers or occasional rain showers to wash away the sewage from the streets.\n\nParagraph 6: The prevailing system was sufficient for the needs of early cities with few occupants, but the tremendous growth of cities during the Industrial Revolution quickly led to terribly over-polluted streets, which acted as a constant source for the outbreak of disease. As recently as the late 19th century sewerage systems in some parts of the highly industrialised United Kingdom were so inadequate that water-borne diseases such as cholera and typhoid remained a risk.\n\nParagraph 7: The first comprehensive sewer system was built in Hamburg, Germany in the mid-19th century, and the first such systems in the United States were built in the late 1850s in Chicago and Brooklyn. Initially these systems discharged sewage directly to surface waters without treatment. But as pollution of water bodies became a concern, cities attempted to treat the sewage before discharge. During the half-century around 1900, these public health interventions succeeded in drastically reducing the incidence of water-borne diseases among the urban population, and were an important cause in the increases of life expectancy experienced at the time.",
+    "example-1": "While the same meaning could be conveyed through the roughly equivalent powerful tea, the fact is that English prefers to speak of tea in terms of being strong rather than in terms of being powerful.",
+    "example-2": "The information age now buries us in data coming at us from every which way.",
+    "example-3": "At noon, he ceased work for the day and spent half an hour practicing the flute, on which he became quite a skilled performer.",
+    "example-4": "Most of the choices we make each day may feel like the products of well-considered decision making. But they're not. They're habits.",
+    "example-5": "He first attracted attention as Harry Handcuff Houdini, on a tour of Europe, where he challenged police forces to keep him locked up."
+  },
+  "chapters": [
+    {
+      "title": "Introduction to techniques",
+      "summary": "This lesson uses the same basic exam techniques as the previous lesson, plus one or two other tips, for true false not given and yes no not given questions.",
+      "keyPoints": [
+        "The most important technique is the keyword technique. This is how you really find answers in the reading test.",
+        "Underline keywords in the question, then search for those words in the passage.",
+        "Compare carefully between the question and the passage to get the answer.",
+        "Don't look at the passage first. Go straight to the questions."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Fact vs opinion questions",
+      "summary": "True false is used when the passage is about facts. Yes no is used when the passage is about the writer's views or opinions. The difference is small, so approach both in the same way.",
+      "keyPoints": [
+        "True false not given: the passage is about facts. Is the statement true according to the passage or not?",
+        "Yes no not given: the passage is about the writer's views or opinions.",
+        "The question asks, do the statements agree with the views expressed by the writer? Yes, they agree, or no, they don't agree.",
+        "That is why you write yes or no instead of true or false for this type of question.",
+        "The differences are not important. Just think correct, incorrect or not given."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Worked examples",
+      "summary": "Five short examples, one for each kind of answer. Each time: underline keywords in the statement, find them in the passage, then compare the two.",
+      "keyPoints": [
+        "TRUE. Statement: It is possible but not normal to say powerful tea. Passage: \"While the same meaning could be conveyed through the roughly equivalent powerful tea, the fact is that English prefers to speak of tea in terms of being strong rather than in terms of being powerful.\" Could be conveyed means possible, and English prefers strong, so powerful tea is not normal. The answer is true.",
+        "YES. Statement: The information age is characterized by our exposure to an abundance of data. Passage: \"The information age now buries us in data coming at us from every which way.\" Buries us in data means the same as an abundance of data. The answer is yes.",
+        "FALSE. Statement: He dedicated the whole day to his work. Passage: \"At noon, he ceased work for the day and spent half an hour practicing the flute, on which he became quite a skilled performer.\" Cease means stop. If he stopped work at noon, he didn't dedicate the whole day to it. The answer is false.",
+        "NO. Statement: The majority of choices we make on a daily basis are conscious decisions. Passage: \"Most of the choices we make each day may feel like the products of well-considered decision making. But they're not. They're habits.\" At first it looks like yes, but then the passage says they are habits, not conscious decisions. The answer is no.",
+        "NOT GIVEN. Statement: Houdini was more successful in Europe than in America. Passage: \"He first attracted attention as Harry Handcuff Houdini, on a tour of Europe, where he challenged police forces to keep him locked up.\" There is something about Houdini and Europe, but nothing about America and no comparison about more successful. The answer is not given."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Choosing the answer",
+      "summary": "Know when to put true or yes, when to put false or no, and when to choose not given.",
+      "keyPoints": [
+        "True or yes: the correct information is given in the passage and you can definitely show it.",
+        "False or no: different information is given, contradicting the statement. It may be different or opposite.",
+        "Not given: we don't know the answer because there isn't enough information, or sometimes there isn't any information.",
+        "Find the keywords, then compare the question and passage carefully.",
+        "Answers are always in the correct order in the passage for this type of question, so you don't have to go back to the beginning for each question."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "The passage: The Development of Sanitation Systems",
+      "summary": "This is the passage for statements 1 to 7. Read it, then work through the statements in Drill mode. The next chapter explains each answer.",
+      "keyPoints": [
+        "Paragraph 1: The first sanitation systems were built in the prehistoric Middle East, in the south-east of the modern country of Iran near Zabol. An inverted siphon system, along with glass covered clay pipes, was used for the first time in the palaces of Crete, Greece. It is still in working condition, after about 3000 years.",
+        "Paragraph 2: Higher population densities required more complex sewer collection and conveyance systems to maintain sanitary conditions in crowded cities. The ancient cities of Harappa and Mohenjo-daro of the Indus Valley civilisation constructed complex networks of brick-lined sewage drains from around 2600 BC and also had outdoor flush toilets connected to this network. The urban areas of the Indus Valley civilisation provided public and private baths, sewage was disposed through underground drains built with precisely laid bricks, and a sophisticated water management system with numerous reservoirs was established.",
+        "Paragraph 3: Roman towns and garrisons in the United Kingdom between 46 BC and 400 AD had complex sewer networks sometimes constructed out of hollowed-out elm logs, which were shaped so that they butted together with the down-stream pipe providing a socket for the upstream pipe.",
+        "Paragraph 4: In some cities, including Rome, Istanbul (Constantinople) and Fustat, networked ancient sewer systems continue to function today as collection systems for those cities' modernised sewer systems. Instead of flowing to a river or the sea, the pipes have been re-routed to modern sewer treatment facilities.",
+        "Paragraph 5: This basic system remained in place with little positive change, until the 16th century, when Sir John Harington invented the first flush toilet as a device for Queen Elizabeth I (his godmother) that released wastes into cesspools. Despite this innovation, most cities did not have a functioning sewer system before the Industrial era, relying instead on nearby rivers or occasional rain showers to wash away the sewage from the streets.",
+        "Paragraph 6: The prevailing system was sufficient for the needs of early cities with few occupants, but the tremendous growth of cities during the Industrial Revolution quickly led to terribly over-polluted streets, which acted as a constant source for the outbreak of disease. As recently as the late 19th century sewerage systems in some parts of the highly industrialised United Kingdom were so inadequate that water-borne diseases such as cholera and typhoid remained a risk.",
+        "Paragraph 7: The first comprehensive sewer system was built in Hamburg, Germany in the mid-19th century, and the first such systems in the United States were built in the late 1850s in Chicago and Brooklyn. Initially these systems discharged sewage directly to surface waters without treatment. But as pollution of water bodies became a concern, cities attempted to treat the sewage before discharge. During the half-century around 1900, these public health interventions succeeded in drastically reducing the incidence of water-borne diseases among the urban population, and were an important cause in the increases of life expectancy experienced at the time."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Practice test analysis",
+      "summary": "Now find each answer in the passage. Sanitation is about dealing with waste water in a place. Read the title, go straight to the first question, underline keywords, then read the passage at normal speed.",
+      "keyPoints": [
+        "Statement 1: Early sanitation systems became more intricate as city populations grew. Paragraph 2 says: \"Higher population densities required more complex sewer collection and conveyance systems... in crowded cities.\" Intricate means complex, so the answer is TRUE.",
+        "Statement 2: The ancient water management systems of the Indus Valley are still in use today. Paragraph 2 describes the Indus Valley drains, baths and reservoirs, but says nothing about today. Paragraph 3 moves on to Roman towns. The answer is NOT GIVEN.",
+        "Statement 3: Some sewage networks built by the Romans in the UK were made out of wood. Paragraph 3 says: \"complex sewer networks sometimes constructed out of hollowed-out elm logs.\" Elm is a tree and logs are pieces of wood, so the answer is TRUE.",
+        "Statement 4: Rome had the most developed of all ancient sanitation systems. The passage never compares Rome with other ancient systems, so the answer is NOT GIVEN.",
+        "Statement 5: By the time of Queen Elizabeth I, the majority of cities had built sewers for waste water. Paragraph 5 says: \"most cities did not have a functioning sewer system.\" This is the opposite, so the answer is FALSE.",
+        "Statement 6: Poor sanitation systems during the Industrial era posed a significant health risk. Paragraph 6 says the growth of cities during the Industrial Revolution led to streets that were \"a constant source for the outbreak of disease\", and that sewerage systems were \"so inadequate\" that diseases \"remained a risk.\" Inadequate means poor, so the answer is TRUE.",
+        "Statement 7: The world's first complete sewage network was constructed in the USA. Paragraph 7 says: \"The first comprehensive sewer system was built in Hamburg, Germany.\" The USA systems came later, so the answer is FALSE."
+      ],
+      "sampleAnswers": []
+    }
+  ],
+  "drills": [
+    {
+      "type": "choice",
+      "group": "Fact vs opinion",
+      "question": "When do the exams use true false not given?",
+      "options": [
+        "When the passage is about facts",
+        "When the passage is about the writer's views or opinions",
+        "When there is no passage"
+      ],
+      "answer": 0,
+      "explanation": "They use true false when the passage is about facts."
+    },
+    {
+      "type": "choice",
+      "group": "Fact vs opinion",
+      "question": "When do the exams use yes no not given?",
+      "options": [
+        "When the passage is about facts",
+        "When the passage is about the writer's views or opinions",
+        "When the questions have a box of words"
+      ],
+      "answer": 1,
+      "explanation": "The exams use yes and no when the passage is about the writer's views or opinions."
+    },
+    {
+      "type": "true-false",
+      "group": "Fact vs opinion",
+      "question": "You need two completely different approaches for true false and yes no questions.",
+      "answer": false,
+      "explanation": "These differences are not important. We can approach both question types in the same way. Just think correct, incorrect or not given."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Techniques",
+      "question": "Underline keywords in the question, then search for those words in the ____.",
+      "answers": [
+        "passage"
+      ],
+      "explanation": "You underline keywords in the question, then search for those words in the passage."
+    },
+    {
+      "type": "true-false",
+      "group": "Techniques",
+      "question": "For true false not given questions, the answers are always in the correct order in the passage.",
+      "answer": true,
+      "explanation": "Answers are always in the correct order in the passage for this type of question. That really helps you."
+    },
+    {
+      "type": "choice",
+      "group": "Worked examples",
+      "question": "It is possible but not normal to say powerful tea.",
+      "options": [
+        "True",
+        "False",
+        "Not given"
+      ],
+      "answer": 0,
+      "explanation": "Could be conveyed means it is possible. English prefers strong rather than powerful, so it's not normal. The answer is true.",
+      "passage": "example-1"
+    },
+    {
+      "type": "choice",
+      "group": "Worked examples",
+      "question": "The information age is characterized by our exposure to an abundance of data.",
+      "options": [
+        "Yes",
+        "No",
+        "Not given"
+      ],
+      "answer": 0,
+      "explanation": "Buries us in data means the same as an abundance of data. The answer is yes.",
+      "passage": "example-2"
+    },
+    {
+      "type": "choice",
+      "group": "Worked examples",
+      "question": "He dedicated the whole day to his work.",
+      "options": [
+        "True",
+        "False",
+        "Not given"
+      ],
+      "answer": 1,
+      "explanation": "Cease means stop. If he stopped working at noon, he definitely didn't dedicate the whole day to work, so the answer is false.",
+      "passage": "example-3"
+    },
+    {
+      "type": "choice",
+      "group": "Worked examples",
+      "question": "The majority of choices we make on a daily basis are conscious decisions.",
+      "options": [
+        "Yes",
+        "No",
+        "Not given"
+      ],
+      "answer": 1,
+      "explanation": "At first it looks like a yes answer, but then we read on: they are habits, not conscious decisions. The answer is no.",
+      "passage": "example-4"
+    },
+    {
+      "type": "choice",
+      "group": "Worked examples",
+      "question": "Houdini was more successful in Europe than in America.",
+      "options": [
+        "True",
+        "False",
+        "Not given"
+      ],
+      "answer": 2,
+      "explanation": "We found something about Houdini and about Europe, but nothing about America and no comparison about more successful. So we have to say not given.",
+      "passage": "example-5"
+    },
+    {
+      "type": "choice",
+      "group": "Choosing the answer",
+      "question": "When do you choose true or yes?",
+      "options": [
+        "When the passage gives different information",
+        "When the correct information is given in the passage and you can definitely show it",
+        "When there isn't enough information"
+      ],
+      "answer": 1,
+      "explanation": "True or yes is when the correct information is given in the passage and you can definitely show that."
+    },
+    {
+      "type": "choice",
+      "group": "Choosing the answer",
+      "question": "When do you choose false or no?",
+      "options": [
+        "When different information is given, contradicting the statement",
+        "When the passage says nothing about the topic",
+        "When the statement uses a hard word"
+      ],
+      "answer": 0,
+      "explanation": "False or no is when different information is given contradicting the statement. The information in the passage is different, maybe opposite, and it proves the statement is wrong."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Choosing the answer",
+      "question": "For not given, we don't know the answer because there isn't enough ____.",
+      "answers": [
+        "information"
+      ],
+      "explanation": "For not given, we don't know the answer because there isn't enough information, or sometimes there isn't any information."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Sanitation exercise",
+      "question": "Intricate means complex or ____.",
+      "answers": [
+        "complicated"
+      ],
+      "explanation": "Intricate means complex or complicated. IELTS reading is a vocabulary test. Paragraph 2 uses the word complex: \"Higher population densities required more complex sewer collection and conveyance systems.\"",
+      "passage": "sanitation"
+    },
+    {
+      "type": "true-false",
+      "group": "Sanitation exercise",
+      "question": "Early sanitation systems became more intricate as city populations grew.",
+      "answer": true,
+      "explanation": "Paragraph 2: \"Higher population densities required more complex sewer collection and conveyance systems to maintain sanitary conditions in crowded cities.\" The early systems did become more complex as the cities grew, so the answer is true.",
+      "passage": "sanitation"
+    },
+    {
+      "type": "choice",
+      "group": "Sanitation exercise",
+      "question": "The ancient water management systems of the Indus Valley are still in use today.",
+      "options": [
+        "True",
+        "False",
+        "Not given"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 2 describes the Indus Valley: \"a sophisticated water management system with numerous reservoirs was established.\" It says nothing about today, and paragraph 3 moves on to Roman towns. The answer is not given.",
+      "passage": "sanitation"
+    },
+    {
+      "type": "gap-fill",
+      "group": "Sanitation exercise",
+      "question": "Elm is a type of tree and logs are pieces of ____ from a tree.",
+      "answers": [
+        "wood"
+      ],
+      "explanation": "Elm is a type of tree and logs are pieces of wood from a tree. Paragraph 3: \"complex sewer networks sometimes constructed out of hollowed-out elm logs.\" So the networks were made out of wood, and the answer is true.",
+      "passage": "sanitation"
+    },
+    {
+      "type": "choice",
+      "group": "Sanitation exercise",
+      "question": "Rome had the most developed of all ancient sanitation systems.",
+      "options": [
+        "True",
+        "False",
+        "Not given"
+      ],
+      "answer": 2,
+      "explanation": "Rome is only mentioned in paragraph 4 as one of the cities where ancient sewer systems still function. There is no comparison between Rome and other ancient systems, so the answer is not given.",
+      "passage": "sanitation"
+    },
+    {
+      "type": "choice",
+      "group": "Sanitation exercise",
+      "question": "By the time of Queen Elizabeth I, the majority of cities had built sewers for waste water.",
+      "options": [
+        "True",
+        "False",
+        "Not given"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 5: \"most cities did not have a functioning sewer system before the Industrial era.\" The answer is false because it's the opposite.",
+      "passage": "sanitation"
+    },
+    {
+      "type": "true-false",
+      "group": "Sanitation exercise",
+      "question": "Poor sanitation systems during the industrial era posed a significant health risk.",
+      "answer": true,
+      "explanation": "Paragraph 6: streets were \"a constant source for the outbreak of disease\", and sewerage systems were \"so inadequate that water-borne diseases such as cholera and typhoid remained a risk.\" Inadequate means poor, and the word risk comes at the end.",
+      "passage": "sanitation"
+    },
+    {
+      "type": "true-false",
+      "group": "Sanitation exercise",
+      "question": "The world's first complete sewage network was constructed in the USA.",
+      "answer": false,
+      "explanation": "Paragraph 7: \"The first comprehensive sewer system was built in Hamburg, Germany in the mid-19th century.\" The USA is mentioned, but its systems came later. The answer is false.",
+      "passage": "sanitation"
+    }
+  ]
+}
