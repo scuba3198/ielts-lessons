@@ -31,7 +31,7 @@ All text fields are plain strings. The site renders them with `textContent`, so 
   "chapters": [
     {
       "title": "string, required",
-      "summary": "string, required. One or two sentences",
+      "summary": "string, optional. One or two sentences that say something the key points do not. Leave it out when it would only repeat them",
       "source": "string, optional. The worksheet section this chapter's worksheet content came from",
       "keyPoints": ["string, at least one"],
       "sampleAnswers": [
@@ -165,7 +165,7 @@ Use only words and ideas from the transcript. When the lesson has a worksheet, s
 ### Build
 
 1. Make one chapter per chapter header. A header that carries a description after a colon, such as `What to expect: You will face 10 to 11 questions...`, gives the chapter its `title` before the colon and its `summary` after it.
-2. When a chapter has no header description, write the `summary` in one or two sentences from the speaker's own points.
+2. Write a `summary` only when it adds something the `keyPoints` do not. A summary that restates the key points shows the same text twice, so leave it out.
 3. Write `keyPoints` as short statements the teacher can read aloud. Keep at most seven per chapter. Keep the speaker's numbers exact.
 4. Copy each answer the speaker says aloud into `sampleAnswers`. Keep the words and fix only fillers. Set `question` when the speaker names it.
 5. Make one drill for each question the speaker asks the student, in the order asked. Set `group` to the topic the speaker introduces, such as `Sport`.

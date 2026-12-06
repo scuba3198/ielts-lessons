@@ -111,7 +111,7 @@ function validateLesson(data, source) {
       const at = `chapters[${i}]`;
       if (!isObject(chapter)) return check(false, at, "must be an object");
       check(isText(chapter.title), `${at}.title`, text);
-      check(isText(chapter.summary), `${at}.summary`, text);
+      check(chapter.summary === undefined || isText(chapter.summary), `${at}.summary`, `${text}, or leave it out`);
       checkSource(chapter, at);
       if (!Array.isArray(chapter.keyPoints) || chapter.keyPoints.length === 0) {
         check(false, `${at}.keyPoints`, "must be an array with at least one string");
@@ -599,7 +599,7 @@ function renderLesson() {
     { class: "lesson-body" },
     el("p", { class: "eyebrow", text: `Chapter ${index + 1}` }),
     el("h2", { class: "chapter-title", text: chapter.title }),
-    el("p", { class: "summary", text: chapter.summary }),
+    chapter.summary ? el("p", { class: "summary", text: chapter.summary }) : null,
     sourceNote(chapter),
     viewSection(chapter),
     worksheetPanel(),
