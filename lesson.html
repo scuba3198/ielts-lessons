@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="modules.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="back" id="back" href="index.html">All modules</a>
+  <div class="brand">
+    <p class="part" id="lesson-part"></p>
+    <h1 id="lesson-title">Loading lesson</h1>
+  </div>
+  <label class="picker" id="picker-wrap" hidden>
+    <span class="visually-hidden">Lesson</span>
+    <select id="picker"></select>
+  </label>
+  <nav class="modes" id="modes" aria-label="Mode" hidden>
+    <button type="button" class="btn" data-mode="lesson" aria-pressed="false">Lesson<kbd>1</kbd></button>
+    <button type="button" class="btn" data-mode="drill" aria-pressed="false">Drill<kbd>2</kbd></button>
+    <button type="button" class="btn" data-mode="practice" aria-pressed="false">Practice<kbd>3</kbd></button>
+  </nav>
+  <button type="button" class="btn" id="scoring" hidden>Scoring<kbd>S</kbd></button>
+</header>
+<div class="app" id="app"></div>
+</body>
+</html>
