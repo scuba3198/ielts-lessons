@@ -66,7 +66,7 @@ A drill takes an optional `type`. Without it, or with `"countdown"`, the drill i
 | --- | --- | --- |
 | `true-false` | `question` (the statement), `answer` (`true` or `false`), `explanation` | Presses True or False (keys `T`, `F`) |
 | `choice` | `question`, `options` (2 to 4 strings), `answer` (index of the correct option, from 0), `explanation` | Picks one option (keys `A` to `D`) |
-| `matching` | `question` (the statement), `options` (2 to 8 strings, such as the names in the box), `answer` (index of the correct option, from 0), `explanation` | Picks the matching option (keys `A` to `H`). The `choice` type holds only 4 options, so use `matching` for a longer list |
+| `matching` | `question` (the statement), `options` (2 to 8 strings, such as the names in the box), `answer` (index of the correct option, from 0), `explanation` | Picks the option that matches the statement (keys `A` to `H`). `choice` holds at most 4 options, so use `matching` for a longer list |
 | `gap-fill` | `question` (must contain `____`), `answers` (accepted words, the first is shown), `explanation` | Types the missing word and presses Enter. Case and extra spaces are ignored |
 
 All four take the optional `group`. After an answer, the screen shows Correct or Incorrect, the right answer, and the `explanation`. Enter or Space moves to the next drill.

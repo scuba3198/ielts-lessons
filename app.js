@@ -203,7 +203,7 @@ function validateLesson(data, source) {
 const QUIZ_TYPES = {
   "true-false": { instruction: "True or false?", hotkeys: ["t", "f"] },
   choice: { instruction: "Choose one answer.", hotkeys: ["a", "b", "c", "d"] },
-  matching: { instruction: "Choose the match.", hotkeys: ["a", "b", "c", "d", "e", "f", "g", "h"] },
+  matching: { instruction: "Choose the option that matches the statement.", hotkeys: ["a", "b", "c", "d", "e", "f", "g", "h"] },
   "gap-fill": { instruction: "Type the missing word and press Enter.", hotkeys: [] },
 };
 const GAP = "____";
