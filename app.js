@@ -686,6 +686,9 @@ function spoilerGate(index) {
       "div",
       { class: "spoiler-actions" },
       button("Go to drills", "spoiler-drills", () => switchMode("drill"), { primary: true }),
+      ...worksheetFiles().map((file, n, all) =>
+        el("a", { class: "btn", href: worksheetUrl(file), target: "_blank", rel: "noopener", text: all.length > 1 ? `Open ${worksheetName(file)}` : "Open worksheet" }),
+      ),
       button("Show this chapter", "spoiler-show", () => {
         openedSpoilers.add(index);
         render();
