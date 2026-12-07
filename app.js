@@ -436,8 +436,9 @@ const RENDERERS = { lesson: renderLesson, drill: renderDrill, practice: renderPr
 function modeHint() {
   const hasDrills = lesson.drills.length > 0;
   if (route.mode === "lesson") {
+    const next = practiceDrills.length > 0 ? "press 2 to practise building answers, then 3 for the drills" : "press 2 to try the drills";
     return hasDrills
-      ? "Read the chapters, then press 2 to try the drills. A chapter that gives away answers stays hidden until you choose to show it."
+      ? `Read the chapters, then ${next}. A chapter that gives away answers stays hidden until you choose to show it.`
       : "Read the chapters in order.";
   }
   if (route.mode === "drill") {
@@ -446,7 +447,7 @@ function modeHint() {
       ? "Press Enter to start the timer, say your answer out loud, then press Enter to see the sample answer. Press 1 to go back to the lesson."
       : "Choose or type your answer, then press Enter for the next question. Press 1 to go back to the lesson.";
   }
-  return "Do this after the drills. Press Enter to show the answer, then the reason, then the full sentence.";
+  return "Do this before the drills. Press Enter to show the answer, then the reason, then the full sentence.";
 }
 
 function render() {
@@ -1024,7 +1025,7 @@ const KEYS = {
   lesson: { ArrowRight: () => move(1), ArrowLeft: () => move(-1), ArrowDown: () => stepView(1), ArrowUp: () => stepView(-1) },
   drill: { ArrowRight: () => move(1), ArrowLeft: () => move(-1), Space: advanceDrill, Enter: advanceDrill, r: revealDrill },
   practice: { ArrowRight: () => move(1), ArrowLeft: () => move(-1), Space: advancePractice, Enter: advancePractice },
-  global: { 1: () => switchMode("lesson"), 2: () => switchMode("drill"), 3: () => switchMode("practice"), s: showScoring },
+  global: { 1: () => switchMode("lesson"), 2: () => switchMode("practice"), 3: () => switchMode("drill"), s: showScoring },
 };
 
 function onKey(event) {
