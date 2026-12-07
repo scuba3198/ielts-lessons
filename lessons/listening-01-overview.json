@@ -1,0 +1,218 @@
+{
+  "title": "IELTS Listening: Overview and Tips",
+  "part": "Listening Lesson 1",
+  "chapters": [
+    {
+      "title": "IELTS listening overview",
+      "keyPoints": [
+        "The test is about 30 minutes long. At the end you have 10 minutes to transfer your answers to a single answer sheet. Use that time to check your answers and your spelling.",
+        "There are 40 questions in total. Each question is worth one mark, so 40 marks altogether. There are four sections of 10 questions. They start off easier and get more difficult.",
+        "Band seven is about 30 out of 40. You can make 10 mistakes and still get a band seven.",
+        "The answers are always in order, as the recording plays.",
+        "There are only three main types of question: mostly gap fill, some multiple choice, and maybe a simple matching question.",
+        "You will hear British, Australian, New Zealand, American and Canadian English. The speakers speak clearly and not too quickly, so practise with the different accents and don't worry too much.",
+        "You only hear the recordings once. This is the most difficult aspect of IELTS listening. If you miss the answer, you don't have another opportunity."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Section one breakdown",
+      "keyPoints": [
+        "You always hear two speakers in section one, having an everyday conversation. Nothing academic.",
+        "The topic is something simple, like making a booking in a hotel or for travel, or joining a library.",
+        "One speaker gives basic information to the other. For example, a receptionist in a hotel asks a guest for their basic details.",
+        "You do a simple gap fill. The missing details are easy things like names, addresses, dates, times and numbers.",
+        "Be very careful with your spelling.",
+        "Aim for a very high score in this section: nine or 10 out of 10 correct. That means you can make mistakes later, in the more difficult sections.",
+        "Practise section one a lot until you become very good at it."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Reading ahead technique",
+      "keyPoints": [
+        "There will be breaks in the recording where you have time to read. They come before each section starts, and in the middle of each section except section four.",
+        "Use each break to prepare the questions that are coming next.",
+        "Don't look back. Don't check what you've just done. That is a waste of time.",
+        "Always read ahead."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Section two breakdown",
+      "keyPoints": [
+        "Use all of the break time at the end of section one to prepare for section two.",
+        "You hear one speaker only. The speaker gives a short speech about a nonacademic topic, like tourism, a park or some local facilities.",
+        "You may have a gap fill, some multiple choice questions, or some matching.",
+        "There is a break in the middle of section two, so you only have to prepare maybe five questions at a time.",
+        "Section two is still quite easy, so aim for a high score.",
+        "Practise section two a lot until you become good at it, before you worry too much about sections three and four."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Section three breakdown",
+      "keyPoints": [
+        "Use the break at the end of section two, and the break in the middle, to read ahead and underline keywords that you might listen for.",
+        "You hear two or three speakers, probably two main speakers and maybe a third. For example, a teacher with two students.",
+        "It is a little more academic: a conversation related to education or training, for example a tutor with a student.",
+        "You get a gap fill or multiple choice. The multiple choice questions can become quite difficult.",
+        "Underline keywords in the questions and in the choices. Later, listen for keywords or synonyms. You might not hear the exact words. If the question has the word lesson, you might hear tutorial or seminar instead.",
+        "This is a difficult section. If you did very well in sections one and two, you might aim for only six or seven correct answers here."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Section four breakdown",
+      "keyPoints": [
+        "Use the break at the end of section three to read ahead. There is no break in the middle of section four, so read and underline as much as you can.",
+        "You hear one speaker giving a speech about an academic topic.",
+        "You get a gap fill, maybe multiple choice. Listen for the keywords or synonyms.",
+        "Section four is supposed to be the most difficult section. The speech is faster and there is more content.",
+        "There is extra information that doesn't necessarily contain any of the answers. You might hear 30 seconds or even longer of speech without any answers.",
+        "The best way to know the test inside out is to do some real practice tests."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Final tips and conclusion",
+      "keyPoints": [
+        "Read ahead during the breaks. Only check back at the end.",
+        "Underline keywords. Listen for the keywords or synonyms. It might not be the exact words that you see in the question.",
+        "Be careful with spelling. If you make a spelling mistake, the answer will be marked wrong.",
+        "Don't get stuck on a difficult question. Miss it and go on to the next one.",
+        "Concentrate. If you lose concentration, you will miss some of the answers, and once you miss one or two, you could miss a lot more. Get used to concentrating for the full 30 minutes."
+      ],
+      "sampleAnswers": []
+    }
+  ],
+  "drills": [
+    {
+      "type": "notes",
+      "group": "The test",
+      "question": "Complete the facts about the test.",
+      "lines": [
+        "The test is about ____ minutes long.",
+        "After it you have ____ minutes to transfer your answers.",
+        "There are ____ questions in total.",
+        "There are ____ sections of 10 questions."
+      ],
+      "answers": [["30"], ["10"], ["40"], ["4", "four"]],
+      "limit": "Write a number in each gap",
+      "explanation": "The test is about 30 minutes long, you have 10 minutes at the end to transfer your answers, and there are 40 questions in four sections of 10."
+    },
+    {
+      "type": "true-false",
+      "group": "The test",
+      "question": "Band seven is about 30 out of 40.",
+      "answer": true,
+      "explanation": "You can make 10 mistakes and still get a band seven."
+    },
+    {
+      "type": "true-false",
+      "group": "The test",
+      "question": "The answers can come in any order.",
+      "answer": false,
+      "explanation": "The answers are always in order, as the recording plays."
+    },
+    {
+      "type": "choice",
+      "group": "The test",
+      "question": "Which type of question is the most common?",
+      "options": ["Gap fill", "Multiple choice", "Matching"],
+      "answer": 0,
+      "explanation": "You've got mostly gap fill questions. There will be lots of those."
+    },
+    {
+      "type": "true-false",
+      "group": "The test",
+      "question": "You hear each recording twice.",
+      "answer": false,
+      "explanation": "You only hear the recordings once. If you've missed the answer, you've missed it."
+    },
+    {
+      "type": "matching",
+      "group": "The four sections",
+      "question": "Two speakers have an everyday conversation, such as booking a hotel.",
+      "options": ["Section one", "Section two", "Section three", "Section four"],
+      "answer": 0,
+      "explanation": "In section one you always hear two speakers having an everyday conversation."
+    },
+    {
+      "type": "matching",
+      "group": "The four sections",
+      "question": "One speaker gives a short speech about a nonacademic topic, such as tourism or a park.",
+      "options": ["Section one", "Section two", "Section three", "Section four"],
+      "answer": 1,
+      "explanation": "In section two you hear one speaker only, on a nonacademic topic."
+    },
+    {
+      "type": "matching",
+      "group": "The four sections",
+      "question": "Two or three speakers talk about education or training, such as a tutor with a student.",
+      "options": ["Section one", "Section two", "Section three", "Section four"],
+      "answer": 2,
+      "explanation": "In section three you hear two or three speakers, in a conversation related to education or training."
+    },
+    {
+      "type": "matching",
+      "group": "The four sections",
+      "question": "One speaker gives a speech about an academic topic, and there is no break in the middle.",
+      "options": ["Section one", "Section two", "Section three", "Section four"],
+      "answer": 3,
+      "explanation": "In section four you hear one speaker on an academic topic, and there is no break in the middle."
+    },
+    {
+      "type": "choice",
+      "group": "The four sections",
+      "question": "What score should you aim for in section one?",
+      "options": ["5 or 6 out of 10", "7 or 8 out of 10", "9 or 10 out of 10"],
+      "answer": 2,
+      "explanation": "Aim for a very high score, nine or 10 out of 10. Then you can make mistakes later in the more difficult sections."
+    },
+    {
+      "type": "true-false",
+      "group": "The four sections",
+      "question": "In section three you might aim for only six or seven correct answers.",
+      "answer": true,
+      "explanation": "This is a difficult section. If you've done very well in sections one and two, you can make mistakes here."
+    },
+    {
+      "type": "gap-fill",
+      "group": "The four sections",
+      "question": "In section four there is extra information that does not contain any ____.",
+      "answers": ["answers"],
+      "explanation": "There'll be extra information which doesn't necessarily contain any of the answers. You might hear 30 seconds or even longer without an answer."
+    },
+    {
+      "type": "choice",
+      "group": "Technique",
+      "question": "What should you do during the breaks in the recording?",
+      "options": ["Check what you have just done", "Read ahead", "Rest"],
+      "answer": 1,
+      "explanation": "Don't look back. Don't check what you've just done. That's a waste of time. Always read ahead."
+    },
+    {
+      "type": "true-false",
+      "group": "Technique",
+      "question": "If the question contains the word lesson, you will hear exactly the word lesson in the recording.",
+      "answer": false,
+      "explanation": "You might hear a similar word. You might hear tutorial or seminar instead of lesson."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Technique",
+      "question": "If you make a ____ mistake, the answer will be marked wrong.",
+      "answers": ["spelling"],
+      "explanation": "Be careful with spelling. If you make a spelling mistake, the answer will be marked wrong."
+    },
+    {
+      "type": "choice",
+      "group": "Technique",
+      "question": "You find one question difficult. What should you do?",
+      "options": ["Miss it and go on to the next one", "Keep thinking about it", "Stop listening"],
+      "answer": 0,
+      "explanation": "Don't get stuck on a difficult question. Move forward. Don't start worrying about it."
+    }
+  ]
+}
