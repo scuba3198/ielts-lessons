@@ -60,7 +60,7 @@ All text fields are plain strings. The site renders them with `textContent`, so 
 
 ### Drill types
 
-A drill takes an optional `type`. Without it, or with `"countdown"`, the drill is the timed speaking drill above. The four types below check the answer on screen and need no `sampleAnswer`, `whatToSay`, `seconds`, or `parts`. Practice mode skips them.
+A drill takes an optional `type`. Without it, or with `"countdown"`, the drill is the timed speaking drill above. The six types below check the answer on screen and need no `sampleAnswer`, `whatToSay`, `seconds`, or `parts`. Practice mode skips them.
 
 | `type` | Fields | Student does |
 | --- | --- | --- |
@@ -69,7 +69,10 @@ A drill takes an optional `type`. Without it, or with `"countdown"`, the drill i
 | `matching` | `question` (the statement), `options` (2 to 8 strings, such as the names in the box), `answer` (index of the correct option, from 0), `explanation` | Picks the option that matches the statement (keys `A` to `H`). `choice` holds at most 4 options, so use `matching` for a longer list |
 | `gap-fill` | `question` (must contain `____`), `answers` (accepted words, the first is shown), `explanation` | Types the missing word and presses Enter. Case and extra spaces are ignored |
 
-All four take the optional `group`. After an answer, the screen shows Correct or Incorrect, the right answer, and the `explanation`. Enter or Space moves to the next drill.
+| `underline` | `question` (the question and its choices as one string), `keywords` (single words from the question), `explanation` | Clicks the words worth listening for, then presses Enter. It is correct only when the chosen words are exactly the `keywords` |
+| `notes` | `question` (the heading of the notes), `lines` (strings that each hold one `____`), `answers` (one list of accepted answers per line, the first is shown), optional `limit` (the word limit, such as `One word and/or a number`), `explanation` | Fills every gap, then presses Enter. It is correct only when every gap is right. Case and extra spaces are ignored |
+
+All six take the optional `group`. After an answer, the screen shows Correct or Incorrect, the right answer, and the `explanation`. Enter or Space moves to the next drill.
 
 ```json
 { "type": "true-false", "group": "The test", "question": "The Reading test lasts 1 hour.", "answer": true, "explanation": "The test lasts 1 hour." }
@@ -204,6 +207,20 @@ Reading transcripts teach facts and technique, so set `sampleAnswers` to `[]` an
 - A number or fact the speaker states becomes a `true-false` or `choice` drill. Make a false statement by negating the speaker's own claim.
 - A definition or a sentence the speaker finishes becomes a `gap-fill` drill. Blank one key word. List only words the speaker uses in `answers`.
 - Write `explanation` in the speaker's words.
+
+### Listening lessons
+
+Listening transcripts teach technique and facts about the test, so set `sampleAnswers` to `[]` and write only self-checking drills. The listening module uses a fixed set of drill types, so every lesson reuses it.
+
+| Need | Type |
+| --- | --- |
+| A fact or number about the test | `true-false` or `choice` |
+| Which section has which speakers, topic or task | `matching` |
+| Which words to listen for in a question | `underline` |
+| Completing notes or a form (Section 1, Section 4) | `notes`, or `gap-fill` for one gap |
+| A map or diagram gap-fill, a matching task, or a multiple-choice task | `gap-fill`, `matching` or `choice`, with a `passage` |
+
+The project has no audio. Build an exercise that needs a recording as a read-along: put the speaker's words in `passages` and set the drill's `passage`, so the student reads the words in place of hearing them. Take the passage word for word from the worksheet when one matches, or from the transcript. Never write one yourself. A diagram that is not in the project becomes a question about the directions the speaker gives.
 
 ### Check
 

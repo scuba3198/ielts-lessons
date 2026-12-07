@@ -756,6 +756,74 @@ a.row:hover .row-name {
   opacity: 0.6;
 }
 
+.question.words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15em 0.3em;
+}
+
+.word {
+  padding: 0 0.15em;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.word:hover:not(:disabled) {
+  background: var(--accent-wash);
+}
+
+.word[aria-pressed="true"] {
+  border-bottom-color: var(--accent);
+  background: var(--accent-wash);
+}
+
+.word:disabled {
+  cursor: default;
+  color: inherit;
+}
+
+.word.is-correct {
+  border-bottom-color: var(--accent);
+  background: var(--accent);
+  color: var(--paper);
+}
+
+.word.is-wrong {
+  text-decoration: line-through;
+}
+
+.notes {
+  display: grid;
+  gap: 0.6rem;
+  max-width: 48rem;
+}
+
+.note-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: var(--text-key);
+}
+
+.note-line .gap-input {
+  flex: 0 1 14rem;
+}
+
+.gap-input.is-correct {
+  border-color: var(--accent);
+}
+
+.gap-input.is-wrong {
+  text-decoration: line-through;
+}
+
 .count-status.is-wrong {
   color: var(--ink-muted);
 }

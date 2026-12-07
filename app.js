@@ -207,8 +207,11 @@ const QUIZ_TYPES = {
   choice: { instruction: "Choose one answer.", hotkeys: ["a", "b", "c", "d"] },
   matching: { instruction: "Choose the option that matches the statement.", hotkeys: ["a", "b", "c", "d", "e", "f", "g", "h"] },
   "gap-fill": { instruction: "Type the missing word and press Enter.", hotkeys: [] },
+  underline: { instruction: "Click the key words, then press Enter to check.", hotkeys: [] },
+  notes: { instruction: "Fill every gap, then press Enter to check.", hotkeys: [] },
 };
 const GAP = "____";
+const wordKey = (word) => word.toLowerCase().replace(/[^\p{L}\p{N}'-]/gu, "");
 
 function checkQuizDrill(drill, at, check, text) {
   const type = drill.type;
@@ -225,6 +228,18 @@ function checkQuizDrill(drill, at, check, text) {
     const listed = Array.isArray(options) && options.length >= 2 && options.length <= most && options.every(isText);
     check(listed, `${at}.options`, `must be an array of 2 to ${most} non-empty strings`);
     check(Number.isInteger(drill.answer) && drill.answer >= 0 && drill.answer < (listed ? options.length : 0), `${at}.answer`, "must be the index of the correct option, starting at 0");
+  } else if (type === "underline") {
+    const words = isText(drill.question) ? drill.question.split(/\s+/).map(wordKey) : [];
+    const listed = Array.isArray(drill.keywords) && drill.keywords.length > 0 && drill.keywords.every((word) => isText(word) && words.includes(wordKey(word)));
+    check(listed, `${at}.keywords`, "must be an array of words that appear in the question");
+  } else if (type === "notes") {
+    const lines = drill.lines;
+    const listed = Array.isArray(lines) && lines.length > 0 && lines.every((line) => isText(line) && line.split(GAP).length === 2);
+    check(listed, `${at}.lines`, `must be an array of lines that each contain one gap ${GAP}`);
+    const matched =
+      listed && Array.isArray(drill.answers) && drill.answers.length === lines.length && drill.answers.every((list) => Array.isArray(list) && list.length > 0 && list.every(isText));
+    check(matched, `${at}.answers`, "must be one list of accepted answers for each line");
+    check(drill.limit === undefined || isText(drill.limit), `${at}.limit`, `${text}, or leave it out`);
   } else {
     check(isText(drill.question) && drill.question.includes(GAP), `${at}.question`, `must contain the gap ${GAP}`);
     const listed = Array.isArray(drill.answers) && drill.answers.length > 0 && drill.answers.every(isText);
@@ -823,7 +838,66 @@ function renderQuiz(drill) {
   };
 
   let controls;
-  if (drill.type === "gap-fill") {
+  let heading = el("h2", { class: "question", text: drill.question });
+  let instruction = kind.instruction;
+  if (drill.type === "underline") {
+    const keys = new Set(drill.keywords.map(wordKey));
+    const words = drill.question.split(/\s+/).map((word) => el("button", { type: "button", class: "word", "aria-pressed": "false", text: word }));
+    words.forEach((node) =>
+      node.addEventListener("click", (event) => {
+        if (!settled) node.setAttribute("aria-pressed", String(node.getAttribute("aria-pressed") !== "true"));
+        if (event.detail > 0) node.blur();
+      }),
+    );
+    const check = () => {
+      let right = true;
+      words.forEach((node) => {
+        const wanted = keys.has(wordKey(node.textContent));
+        const chosen = node.getAttribute("aria-pressed") === "true";
+        right = right && wanted === chosen;
+        node.classList.toggle("is-correct", wanted);
+        node.classList.toggle("is-wrong", chosen && !wanted);
+      });
+      settle(right, drill.keywords.join(", "));
+    };
+    const submit = button("Check", "check", check, { primary: true });
+    lock = () => {
+      submit.disabled = true;
+      words.forEach((node) => (node.disabled = true));
+    };
+    quizKeys.Enter = check;
+    heading = el("h2", { class: "question words" }, ...words);
+    controls = el("div", { class: "gap-row" }, submit);
+  } else if (drill.type === "notes") {
+    const inputs = drill.lines.map((line, n) => {
+      const input = el("input", { type: "text", class: "gap-input", "data-key": `gap-${n}`, autocomplete: "off", spellcheck: "false", "aria-label": `Gap ${n + 1}` });
+      input.addEventListener("keydown", (event) => {
+        if (event.key !== "Enter") return;
+        event.preventDefault();
+        check();
+      });
+      const [before, after] = line.split(GAP);
+      return { input, row: el("p", { class: "note-line" }, before, input, after) };
+    });
+    const check = () => {
+      if (inputs.some(({ input }) => input.value.trim() === "")) return;
+      let right = true;
+      inputs.forEach(({ input }, n) => {
+        const good = drill.answers[n].some((accepted) => normalizeAnswer(accepted) === normalizeAnswer(input.value));
+        right = right && good;
+        input.classList.toggle("is-correct", good);
+        input.classList.toggle("is-wrong", !good);
+      });
+      settle(right, drill.lines.map((line, n) => line.replace(GAP, drill.answers[n][0])).join("; "));
+    };
+    const submit = button("Check", "check", check, { primary: true });
+    lock = () => {
+      submit.disabled = true;
+      inputs.forEach(({ input }) => (input.disabled = true));
+    };
+    if (drill.limit) instruction = `${drill.limit}. ${instruction}`;
+    controls = el("div", { class: "notes" }, ...inputs.map(({ row }) => row), submit);
+  } else if (drill.type === "gap-fill") {
     const input = el("input", { type: "text", class: "gap-input", "data-key": "gap", autocomplete: "off", spellcheck: "false", "aria-label": "Your answer" });
     const check = () => {
       if (input.value.trim() === "") return;
@@ -879,10 +953,10 @@ function renderQuiz(drill) {
       "div",
       { class: passage ? "stage has-passage" : "stage" },
       drill.group ? el("p", { class: "eyebrow", text: drill.group }) : null,
-      el("h2", { class: "question", text: drill.question }),
+      heading,
       sourceNote(drill),
       passage,
-      el("p", { class: "instruction", text: kind.instruction }),
+      el("p", { class: "instruction", text: instruction }),
       controls,
       status,
       feedback,
