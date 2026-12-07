@@ -60,19 +60,21 @@ All text fields are plain strings. The site renders them with `textContent`, so 
 
 ### Drill types
 
-A drill takes an optional `type`. Without it, or with `"countdown"`, the drill is the timed speaking drill above. The three types below check the answer on screen and need no `sampleAnswer`, `whatToSay`, `seconds`, or `parts`. Practice mode skips them.
+A drill takes an optional `type`. Without it, or with `"countdown"`, the drill is the timed speaking drill above. The four types below check the answer on screen and need no `sampleAnswer`, `whatToSay`, `seconds`, or `parts`. Practice mode skips them.
 
 | `type` | Fields | Student does |
 | --- | --- | --- |
 | `true-false` | `question` (the statement), `answer` (`true` or `false`), `explanation` | Presses True or False (keys `T`, `F`) |
 | `choice` | `question`, `options` (2 to 4 strings), `answer` (index of the correct option, from 0), `explanation` | Picks one option (keys `A` to `D`) |
+| `matching` | `question` (the statement), `options` (2 to 8 strings, such as the names in the box), `answer` (index of the correct option, from 0), `explanation` | Picks the matching option (keys `A` to `H`). The `choice` type holds only 4 options, so use `matching` for a longer list |
 | `gap-fill` | `question` (must contain `____`), `answers` (accepted words, the first is shown), `explanation` | Types the missing word and presses Enter. Case and extra spaces are ignored |
 
-All three take the optional `group`. After an answer, the screen shows Correct or Incorrect, the right answer, and the `explanation`. Enter or Space moves to the next drill.
+All four take the optional `group`. After an answer, the screen shows Correct or Incorrect, the right answer, and the `explanation`. Enter or Space moves to the next drill.
 
 ```json
 { "type": "true-false", "group": "The test", "question": "The Reading test lasts 1 hour.", "answer": true, "explanation": "The test lasts 1 hour." }
 { "type": "choice", "question": "How many questions do you answer?", "options": ["20", "30", "40"], "answer": 2, "explanation": "You answer 40 questions." }
+{ "type": "matching", "question": "Happiness cannot be achieved without action.", "options": ["Aristotle", "Epicurus", "Sonja Lyubomirsky", "Mark Leary", "Andrew Steptow and Michael Marmot"], "answer": 0, "explanation": "Aristotle says happiness requires activity or action." }
 { "type": "gap-fill", "question": "Comprehension means ____.", "answers": ["understanding"], "explanation": "Comprehension means understanding." }
 ```
 

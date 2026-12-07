@@ -203,6 +203,7 @@ function validateLesson(data, source) {
 const QUIZ_TYPES = {
   "true-false": { instruction: "True or false?", hotkeys: ["t", "f"] },
   choice: { instruction: "Choose one answer.", hotkeys: ["a", "b", "c", "d"] },
+  matching: { instruction: "Choose the match.", hotkeys: ["a", "b", "c", "d", "e", "f", "g", "h"] },
   "gap-fill": { instruction: "Type the missing word and press Enter.", hotkeys: [] },
 };
 const GAP = "____";
@@ -216,10 +217,11 @@ function checkQuizDrill(drill, at, check, text) {
   check(isText(drill.explanation), `${at}.explanation`, text);
   if (type === "true-false") {
     check(typeof drill.answer === "boolean", `${at}.answer`, "must be true or false");
-  } else if (type === "choice") {
+  } else if (type === "choice" || type === "matching") {
     const options = drill.options;
-    const listed = Array.isArray(options) && options.length >= 2 && options.length <= 4 && options.every(isText);
-    check(listed, `${at}.options`, "must be an array of 2 to 4 non-empty strings");
+    const most = QUIZ_TYPES[type].hotkeys.length;
+    const listed = Array.isArray(options) && options.length >= 2 && options.length <= most && options.every(isText);
+    check(listed, `${at}.options`, `must be an array of 2 to ${most} non-empty strings`);
     check(Number.isInteger(drill.answer) && drill.answer >= 0 && drill.answer < (listed ? options.length : 0), `${at}.answer`, "must be the index of the correct option, starting at 0");
   } else {
     check(isText(drill.question) && drill.question.includes(GAP), `${at}.question`, `must contain the gap ${GAP}`);
