@@ -27,12 +27,13 @@ All text fields are plain strings. The site renders them with `textContent`, so 
 {
   "title": "string, required",
   "part": "string, required. Free text such as \"Part 1\"",
-  "worksheet": "string, optional. File name of the lesson's worksheet PDF, such as \"worksheet-1.pdf\"",
+  "worksheet": "string or list of strings, optional. File name of the lesson's worksheet PDF, such as \"worksheet-1.pdf\". A list names several worksheets",
   "chapters": [
     {
       "title": "string, required",
       "summary": "string, optional. One or two sentences that say something the key points do not. Leave it out when it would only repeat them",
       "source": "string, optional. The worksheet section this chapter's worksheet content came from",
+      "worksheet": "string, optional. Which worksheet that section is in. Needed only when the lesson has several",
       "keyPoints": ["string, at least one"],
       "sampleAnswers": [
         { "question": "string, optional", "answer": "string, required" }
@@ -47,6 +48,7 @@ All text fields are plain strings. The site renders them with `textContent`, so 
       "group": "string, optional. Label shown above the question",
       "question": "string, required",
       "source": "string, optional. The worksheet section this drill came from",
+      "worksheet": "string, optional. Which worksheet that section is in. Needed only when the lesson has several",
       "sampleAnswer": "string or null, required. Use null when the transcript gives no sample",
       "whatToSay": "string, required. The guidance the teacher gives",
       "seconds": 15,
@@ -103,9 +105,23 @@ Rules for anything taken from the worksheet:
 - Copy it as written. Never invent it, reword it, or fill a gap from memory. Fix nothing except a plain PDF extraction error, such as a broken line.
 - Say where it came from. Set `source` on the chapter or drill to the worksheet section, such as `"Section 2, Exercise 3"` or `"Page 4, Sample answers"`.
 - A `source` needs the lesson's `worksheet`. The page lists an error when `source` is set and `worksheet` is not.
+- When the lesson has several worksheets, an item with a `source` also sets its own `worksheet` to the file name (or the full value) of the worksheet it came from. The page lists an error when it is missing or names none of the lesson's worksheets.
 - If the worksheet does not have the item, leave it out. For a countdown drill, use `sampleAnswer: null`.
 
-The lesson page shows a small italic line under the chapter summary and under the drill question: `From <worksheet>, <source>`. An item with no `source` shows nothing.
+The lesson page shows a small italic line under the chapter summary and under the drill question: `From <worksheet file name>, <source>`. With several worksheets it names the one the item's `worksheet` points to. An item with no `source` shows nothing.
+
+#### Several worksheets
+
+Give `worksheet` a list when a lesson teaches more than one worksheet's topics.
+
+```json
+"worksheet": ["IELTS-Simon-Worksheets-full/03 Speaking/a.pdf", "IELTS-Simon-Worksheets-full/03 Speaking/b.pdf"],
+"credit": [{ "author": "Simon", "source": "IELTS-Simon's video course" }, null]
+```
+
+- A string still means one worksheet, so every lesson written before lists existed works unchanged.
+- `credit` is then a list of the same length, one entry per worksheet in the same order. Use `null` for a worksheet whose PDF states no credit.
+- The panel shows one entry per worksheet, each with its own credit line. A PDF loads only for the entry the student opens.
 
 ### Worksheet panel and credit
 
@@ -115,7 +131,7 @@ The page finds the PDF at `worksheets/<Module>/<worksheet>`, a relative path. `<
 
 When the PDF sits in another folder, such as a collection folder, set `worksheet` to its path from `worksheets/`, with forward slashes: `"IELTS-Simon-Worksheets-full/04 Reading/Reading, lesson 3 - Practice exercise.pdf"`. A value with a slash is read as that path. A value without one is read as a file name in the module folder. The page shows only the last part, the file name, in the panel and in the `From ...` source line.
 
-`credit` is optional. It names who made the worksheet and where it came from, and shows as a short line under the panel: `Credit: <author>, <source>`.
+`credit` is optional. It names who made the worksheet and where it came from, and shows as a short line under the worksheet: `Credit: <author>, <source>`. With a list of worksheets, `credit` is a list too (see Several worksheets).
 
 ```json
 "credit": { "author": "Simon", "source": "IELTS-Simon's video course" }
