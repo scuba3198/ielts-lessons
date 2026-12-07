@@ -113,6 +113,8 @@ A lesson with a `worksheet` shows a Worksheet panel at the bottom of each chapte
 
 The page finds the PDF at `worksheets/<Module>/<worksheet>`, a relative path. `<Module>` is the module's label as the homepage shows it, such as `Reading`, so the folder name must match.
 
+When the PDF sits in another folder, such as a collection folder, set `worksheet` to its path from `worksheets/`, with forward slashes: `"IELTS-Simon-Worksheets-full/04 Reading/Reading, lesson 3 - Practice exercise.pdf"`. A value with a slash is read as that path. A value without one is read as a file name in the module folder. The page shows only the last part, the file name, in the panel and in the `From ...` source line.
+
 `credit` is optional. It names who made the worksheet and where it came from, and shows as a short line under the panel: `Credit: <author>, <source>`.
 
 ```json
@@ -133,10 +135,10 @@ If the PDF is missing, the panel shows the credit line and the note "The workshe
 
 Whenever you add a lesson, find its worksheet by content, not by file name.
 
-1. List the PDFs in the lesson's module folder inside `worksheets/`, such as `worksheets/Reading/` for a `reading` lesson.
+1. List every PDF under `worksheets/`, searching all subfolders recursively. That includes module folders such as `worksheets/Reading/` and collection folders such as `worksheets/IELTS-Simon-Worksheets-full/`. Do not limit the search to the lesson's own module folder.
 2. From each PDF extract only the headings and the first page text. Read nothing else.
 3. Compare that text to the lesson's chapter titles, drill questions, and exercises.
-4. Use a PDF only when its content clearly covers the same topics as the lesson and exactly one PDF does. Then set `worksheet` to its file name and add the worksheet material under the Worksheets rules above.
+4. Use a PDF only when its content clearly covers the same topics as the lesson and exactly one PDF in the whole search does. Then set `worksheet` to its path under the module folder or file name (see Worksheet panel and credit) and add the worksheet material under the Worksheets rules above.
 5. If no PDF matches, or several do, add the lesson without a `worksheet` and say so in the report.
 6. In the report, say what content the chosen PDF matched on, such as the passage title, a question, or a heading that the lesson also has.
 
