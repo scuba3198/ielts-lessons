@@ -15,5 +15,6 @@
   { "id": "reading-08-short-answers", "module": "reading" },
   { "id": "reading-09-sentence-endings", "module": "reading" },
   { "id": "reading-10-course-summary", "module": "reading" },
-  { "id": "listening-01-overview", "module": "listening" }
+  { "id": "listening-01-overview", "module": "listening" },
+  { "id": "listening-02-example-questions", "module": "listening" }
 ]
