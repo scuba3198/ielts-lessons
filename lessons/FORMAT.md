@@ -83,7 +83,7 @@ All six take the optional `group`. After an answer, the screen shows Correct or 
 
 ### Passages
 
-A reading lesson can show a passage beside a self-checking drill, so the student does not need the original worksheet. Put the text in a top-level `passages` object, then name it in the drill.
+A reading or listening lesson can show a passage beside a self-checking drill, so the student does not need the original worksheet. Put the text in a top-level `passages` object, then name it in the drill.
 
 ```json
 {
