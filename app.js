@@ -30,6 +30,8 @@ let lesson = null;
 let lessonModule = null;
 let worksheet = { status: "closed", index: 0 };
 let practiceDrills = [];
+// Visible modes in button order. The number keys follow this order, so a lesson with no Practice mode still reads 1, 2.
+let modeOrder = ["lesson"];
 let scoringIndex = -1;
 let route = { mode: "lesson", index: 0 };
 const lastIndex = { lesson: 0, drill: 0, practice: 0 };
@@ -341,7 +343,13 @@ function start(data, manifest, id) {
     modeButton.hidden = countFor(modeButton.dataset.mode) === 0;
     modeButton.addEventListener("click", () => switchMode(modeButton.dataset.mode));
   }
-  dom.modes.hidden = dom.modeButtons.filter((modeButton) => !modeButton.hidden).length < 2;
+  const shown = dom.modeButtons.filter((modeButton) => !modeButton.hidden);
+  modeOrder = shown.map((modeButton) => modeButton.dataset.mode);
+  shown.forEach((modeButton, position) => {
+    const key = modeButton.querySelector("kbd");
+    if (key) key.textContent = String(position + 1);
+  });
+  dom.modes.hidden = shown.length < 2;
   dom.scoring.hidden = scoringIndex < 0;
   dom.scoring.addEventListener("click", showScoring);
   if (manifest.length > 1) buildPicker(manifest, id, data.title);
@@ -406,6 +414,11 @@ function switchMode(mode) {
   if (countFor(mode) > 0) go(mode, lastIndex[mode]);
 }
 
+function switchByKey(position) {
+  const mode = modeOrder[position - 1];
+  if (mode) switchMode(mode);
+}
+
 function showScoring() {
   if (scoringIndex < 0) return;
   pendingView = chapterViews(lesson.chapters[scoringIndex]).findIndex((view) => view.kind === "scoring");
@@ -436,7 +449,7 @@ const RENDERERS = { lesson: renderLesson, drill: renderDrill, practice: renderPr
 function modeHint() {
   const hasDrills = lesson.drills.length > 0;
   if (route.mode === "lesson") {
-    const next = practiceDrills.length > 0 ? "press 2 to practise building answers, then 3 for the drills" : "press 2 to try the drills";
+    const next = practiceDrills.length > 0 ? "press 2 to practise building answers, then 3 for the drills" : `press ${modeOrder.indexOf("drill") + 1} to try the drills`;
     return hasDrills
       ? `Read the chapters, then ${next}. A chapter that gives away answers stays hidden until you choose to show it.`
       : "Read the chapters in order.";
@@ -663,7 +676,7 @@ function spoilerGate(index) {
   return el(
     "div",
     { class: "spoiler-gate" },
-    el("p", { class: "spoiler-text", text: "This chapter gives away the answers. Try the drills first, then come back to check your work." }),
+    el("p", { class: "spoiler-text", text: lesson.worksheet === undefined ? "This chapter gives away the answers. Try the drills first, then come back to check your work." : "This chapter gives away the answers. Print the worksheet and try the drills first, then come back to check your work." }),
     el(
       "div",
       { class: "spoiler-actions" },
@@ -1025,7 +1038,7 @@ const KEYS = {
   lesson: { ArrowRight: () => move(1), ArrowLeft: () => move(-1), ArrowDown: () => stepView(1), ArrowUp: () => stepView(-1) },
   drill: { ArrowRight: () => move(1), ArrowLeft: () => move(-1), Space: advanceDrill, Enter: advanceDrill, r: revealDrill },
   practice: { ArrowRight: () => move(1), ArrowLeft: () => move(-1), Space: advancePractice, Enter: advancePractice },
-  global: { 1: () => switchMode("lesson"), 2: () => switchMode("practice"), 3: () => switchMode("drill"), s: showScoring },
+  global: { 1: () => switchByKey(1), 2: () => switchByKey(2), 3: () => switchByKey(3), s: showScoring },
 };
 
 function onKey(event) {
