@@ -154,9 +154,11 @@ Whenever you add a lesson, find its worksheet by content, not by file name.
 1. List every PDF under `worksheets/`, searching all subfolders recursively. That includes module folders such as `worksheets/Reading/` and collection folders such as `worksheets/IELTS-Simon-Worksheets-full/`. Do not limit the search to the lesson's own module folder.
 2. From each PDF extract only the headings and the first page text. Read nothing else.
 3. Compare that text to the lesson's chapter titles, drill questions, and exercises.
-4. Use a PDF only when its content clearly covers the same topics as the lesson and exactly one PDF in the whole search does. Then set `worksheet` to its path under the module folder or file name (see Worksheet panel and credit) and add the worksheet material under the Worksheets rules above.
-5. If no PDF matches, or several do, add the lesson without a `worksheet` and say so in the report.
-6. In the report, say what content the chosen PDF matched on, such as the passage title, a question, or a heading that the lesson also has.
+4. Judge each PDF on its own. A lesson may use every PDF whose content clearly covers a topic the lesson teaches. A PDF counts only when it matches on specific content, such as a passage title, a task question, or a heading that the lesson also has. Do not use a PDF for a topic the lesson does not teach.
+5. Skip a PDF whose match is unclear, or that overlaps the lesson only in part, such as one shared fact or generic advice. Do not guess. Several matching PDFs are no reason to skip, but each one must pass step 4.
+6. Read a PDF in full only after it matched. Never read one that did not.
+7. Set `worksheet` to the file name or path of one matching PDF, or to a list when several match (see Several worksheets and Worksheet panel and credit). Add the worksheet material under the Worksheets rules above. If no PDF matches, add the lesson without a `worksheet`.
+8. In the report, list each PDF used and the content it matched on. List each PDF skipped as unclear or partly overlapping, with the reason.
 
 ### Field rules
 
