@@ -568,7 +568,12 @@ function viewSection(chapter) {
 function sourceNote(item) {
   if (!item.source) return null;
   const file = findWorksheet(item.worksheet, worksheetFiles()) ?? worksheetFiles()[0];
-  return el("p", { class: "source", text: `From ${worksheetName(file)}, ${item.source}` });
+  return el(
+    "div",
+    { class: "source-row" },
+    el("p", { class: "source", text: `From ${worksheetName(file)}, ${item.source}` }),
+    el("a", { class: "btn source-open", href: worksheetUrl(file), target: "_blank", rel: "noopener", text: "Open worksheet" }),
+  );
 }
 
 // Worksheet PDFs live in worksheets/<Module>/. A local server can list a folder, so the page checks there first.

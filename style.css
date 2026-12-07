@@ -835,6 +835,16 @@ a.row:hover .row-name {
   font-style: italic;
   color: var(--ink-muted);
 }
+.source-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em 1em;
+  margin: 0.35em 0 0;
+}
+.source-row .source {
+  margin: 0;
+}
 .worksheet-name,
 .worksheet-note {
   max-width: 50em;
