@@ -123,7 +123,8 @@ Give `worksheet` a list when a lesson teaches more than one worksheet's topics.
 
 - A string still means one worksheet, so every lesson written before lists existed works unchanged.
 - `credit` is then a list of the same length, one entry per worksheet in the same order. Use `null` for a worksheet whose PDF states no credit.
-- The panel shows one entry per worksheet, each with its own credit line. A PDF loads only for the entry the student opens.
+- Each chapter shows only the worksheet its own `worksheet` field names, with that worksheet's credit line. A chapter with no `worksheet` field shows no worksheet panel. A PDF loads only when the student opens it.
+- Set `worksheet` on every chapter that belongs to a worksheet, even one with no `source`, such as the transcript chapter that teaches the same topic.
 
 ### Worksheet panel and credit
 

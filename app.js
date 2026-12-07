@@ -630,16 +630,15 @@ function worksheetEntry(index) {
   if (credit) parts.push(el("p", { class: "source", text: `Credit: ${credit.author}, ${credit.source}` }));
   return parts;
 }
-function worksheetPanel() {
+// A lesson with one worksheet shows it on every chapter. A lesson with several shows, on each chapter, only the
+// worksheet that the chapter names, and nothing when the chapter names none.
+function worksheetPanel(chapter) {
   const files = worksheetFiles();
   if (files.length === 0) return null;
   if (files.length === 1) return el("section", { class: "block worksheet" }, el("h3", { class: "block-title", text: "Worksheet" }), ...worksheetEntry(0));
-  return el(
-    "section",
-    { class: "block worksheet" },
-    el("h3", { class: "block-title", text: "Worksheets" }),
-    ...files.map((file, index) => el("div", { class: "worksheet-entry" }, ...worksheetEntry(index))),
-  );
+  const own = findWorksheet(chapter.worksheet, files);
+  if (own === undefined) return null;
+  return el("section", { class: "block worksheet" }, el("h3", { class: "block-title", text: "Worksheet" }), ...worksheetEntry(files.indexOf(own)));
 }
 // Chapters marked "spoiler" give away drill answers, so they stay hidden until the student opens them.
 const openedSpoilers = new Set();
@@ -706,7 +705,7 @@ function renderLesson() {
           sourceNote(chapter),
           viewSection(chapter),
         ]),
-    worksheetPanel(),
+    worksheetPanel(chapter),
   );
 
   return el(
