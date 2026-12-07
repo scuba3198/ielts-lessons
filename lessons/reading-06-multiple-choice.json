@@ -34,7 +34,7 @@
         "Paragraph one explains what brain drain means but says nothing about when people first used the term, so continue to paragraph two.",
         "In paragraph two, \"was coined\" means \"was first used\". The phrase was invented by the Royal Society in the 1950s to describe scientists and technologists moving to North America from post-war Europe.",
         "A is wrong because post-war means after the war. B is wrong because Einstein was an earlier example, before the term was used. D is too general. The answer is C.",
-        "To coin a phrase or term means to invent it first. Post-war means after the war. This is why Simon says IELTS reading is a vocabulary test."
+        "To coin a phrase or term means to invent it first. Post-war means after the war. This is why IELTS reading is called a vocabulary test."
       ],
       "sampleAnswers": []
     },
@@ -125,9 +125,9 @@
     {
       "type": "gap-fill",
       "group": "Exam strategies",
-      "question": "Points four and five of reading lesson two are what Simon calls the ____ technique.",
+      "question": "Points four and five of reading lesson two are the ____ technique.",
       "answers": ["keyword"],
-      "explanation": "This is what I call the keyword technique. This is really the key to getting the answers."
+      "explanation": "This is the keyword technique. This is really the key to getting the answers."
     },
     {
       "type": "true-false",

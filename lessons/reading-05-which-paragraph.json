@@ -47,7 +47,7 @@
         "Technique three: start with the easiest statement.",
         "The easiest one may contain information you remember reading about when you did the other questions.",
         "It might instead contain easy keywords that you can scan for, such as the name of a city or a year.",
-        "Simon does not usually recommend scanning, because people miss the answers by scanning too quickly.",
+        "Scanning is not usually recommended, because people miss the answers by scanning too quickly.",
         "For this difficult type of question, if a statement has very distinctive words, names or numbers, start with that and scan for it.",
         "You might get lucky and find the answer quickly."
       ],
@@ -205,7 +205,7 @@
     {
       "type": "true-false",
       "group": "Techniques",
-      "question": "Simon usually recommends scanning.",
+      "question": "You should usually scan for the answers.",
       "answer": false,
       "explanation": "I don't usually recommend scanning. Scanning is a technique that often causes problems because people miss the answers by scanning too quickly. However, for this difficult type of question, if a statement has very distinctive words, names or numbers, start with that and scan for it."
     },
