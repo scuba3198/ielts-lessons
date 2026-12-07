@@ -630,13 +630,13 @@ function worksheetEntry(index) {
   if (credit) parts.push(el("p", { class: "source", text: `Credit: ${credit.author}, ${credit.source}` }));
   return parts;
 }
-// A lesson with one worksheet shows it on every chapter. A lesson with several shows, on each chapter, only the
-// worksheet that the chapter names, and nothing when the chapter names none.
+// A chapter shows only the worksheet it names. When no chapter names a worksheet, a lesson with one worksheet
+// shows it on every chapter. A chapter that names none shows no worksheet panel otherwise.
 function worksheetPanel(chapter) {
   const files = worksheetFiles();
   if (files.length === 0) return null;
-  if (files.length === 1) return el("section", { class: "block worksheet" }, el("h3", { class: "block-title", text: "Worksheet" }), ...worksheetEntry(0));
-  const own = findWorksheet(chapter.worksheet, files);
+  const anyNamed = lesson.chapters.some((item) => item.worksheet !== undefined);
+  const own = files.length === 1 && !anyNamed ? files[0] : findWorksheet(chapter.worksheet, files);
   if (own === undefined) return null;
   return el("section", { class: "block worksheet" }, el("h3", { class: "block-title", text: "Worksheet" }), ...worksheetEntry(files.indexOf(own)));
 }
