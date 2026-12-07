@@ -773,6 +773,9 @@ a.row:hover .row-name {
   margin: 0 0 0.6em;
   color: var(--ink-muted);
 }
+.worksheet-entry + .worksheet-entry {
+  margin-top: 1.6em;
+}
 .worksheet-bar {
   display: flex;
   flex-wrap: wrap;

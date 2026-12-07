@@ -27,7 +27,7 @@ const dom = {
 
 let lesson = null;
 let lessonModule = null;
-let worksheet = { status: "closed" };
+let worksheet = { status: "closed", index: 0 };
 let practiceDrills = [];
 let scoringIndex = -1;
 let route = { mode: "lesson", index: 0 };
@@ -91,18 +91,36 @@ function validateLesson(data, source) {
 
   check(isText(data.title), "title", text);
   check(isText(data.part), "part", text);
-  check(data.worksheet === undefined || isText(data.worksheet), "worksheet", `${text}, or leave it out`);
+  const files = data.worksheet === undefined ? [] : [].concat(data.worksheet);
   check(
-    data.credit === undefined || (isObject(data.credit) && isText(data.credit.author) && isText(data.credit.source) && isText(data.worksheet)),
-    "credit",
-    `must be { "author": "...", "source": "..." } with both as non-empty strings, and the lesson must name its "worksheet". Or leave it out`,
+    data.worksheet === undefined || (files.length > 0 && files.every(isText)),
+    "worksheet",
+    `${text}, or a non-empty list of them. Or leave it out`,
   );
-  const checkSource = (item, at) =>
+  const isCredit = (credit) => isObject(credit) && isText(credit.author) && isText(credit.source);
+  const creditOk = Array.isArray(data.credit)
+    ? Array.isArray(data.worksheet) && data.credit.length === files.length && data.credit.every((credit) => credit === null || isCredit(credit))
+    : isCredit(data.credit) && !Array.isArray(data.worksheet);
+  check(
+    data.credit === undefined || (files.length > 0 && creditOk),
+    "credit",
+    `must be { "author": "...", "source": "..." } with both as non-empty strings, and the lesson must name its "worksheet". With a list of worksheets, give a list of the same length, using null for a worksheet with no credit. Or leave it out`,
+  );
+  // An item names the worksheet it came from. With one worksheet the name is implied.
+  const checkSource = (item, at) => {
     check(
-      item.source === undefined || (isText(item.source) && isText(data.worksheet)),
+      item.source === undefined || (isText(item.source) && files.length > 0),
       `${at}.source`,
       `${text}, and the lesson must name its "worksheet". Or leave it out`,
     );
+    if (item.source !== undefined && files.length > 1) {
+      check(
+        findWorksheet(item.worksheet, files) !== undefined,
+        `${at}.worksheet`,
+        "the lesson has several worksheets, so an item with a source must name which one, using the file name or path from the lesson's worksheet list",
+      );
+    }
+  };
 
   if (!Array.isArray(data.chapters) || data.chapters.length === 0) {
     check(false, "chapters", "must be an array with at least one chapter");
@@ -292,7 +310,7 @@ function countFor(mode) {
 
 function start(data, manifest, id) {
   lesson = data;
-  worksheet = { status: lessonModule ? "closed" : "missing" };
+  worksheet = { status: lessonModule ? "closed" : "missing", index: 0 };
   practiceDrills = data.drills.filter((drill) => drill.parts);
   scoringIndex = data.chapters.findIndex((chapter) => chapter.criteria);
 
@@ -496,7 +514,9 @@ function viewSection(chapter) {
 
 // A discreet line naming the worksheet section an item was copied from. Nothing shows without a source.
 function sourceNote(item) {
-  return item.source ? el("p", { class: "source", text: `From ${worksheetName()}, ${item.source}` }) : null;
+  if (!item.source) return null;
+  const file = findWorksheet(item.worksheet, worksheetFiles()) ?? worksheetFiles()[0];
+  return el("p", { class: "source", text: `From ${worksheetName(file)}, ${item.source}` });
 }
 
 // Worksheet PDFs live in worksheets/<Module>/. A local server can list a folder, so the page checks there first.
@@ -506,72 +526,97 @@ function canProbeWorksheets() {
 }
 // A bare file name lives in worksheets/<Module>/. A name with a slash is a path from worksheets/, such as
 // "IELTS-Simon-Worksheets-full/04 Reading/file.pdf", so a collection folder works without moving its files.
-function worksheetParts() {
-  return lesson.worksheet.includes("/") ? lesson.worksheet.split("/") : [lessonModule, lesson.worksheet];
+// A lesson names one worksheet as a string or several as a list.
+function worksheetFiles() {
+  return lesson.worksheet === undefined ? [] : [].concat(lesson.worksheet);
 }
-function worksheetName() {
-  return worksheetParts().at(-1);
+// An item may name its worksheet by full value or by file name alone.
+function findWorksheet(value, files) {
+  return files.find((file) => file === value || worksheetName(file) === value);
 }
-function worksheetFolder() {
-  return `worksheets/${worksheetParts().slice(0, -1).map(encodeURIComponent).join("/")}/`;
+function worksheetParts(file) {
+  return file.includes("/") ? file.split("/") : [lessonModule, file];
 }
-function worksheetUrl() {
-  return worksheetFolder() + encodeURIComponent(worksheetName());
+function worksheetName(file) {
+  return worksheetParts(file).at(-1);
+}
+function worksheetFolder(file) {
+  return `worksheets/${worksheetParts(file).slice(0, -1).map(encodeURIComponent).join("/")}/`;
+}
+function worksheetUrl(file) {
+  return worksheetFolder(file) + encodeURIComponent(worksheetName(file));
+}
+function worksheetCredit(index) {
+  return Array.isArray(lesson.credit) ? lesson.credit[index] : index === 0 ? lesson.credit : undefined;
 }
 // Ask the folder listing first, because a request for a missing file puts a 404 in the console.
 // A server with no listing gets a HEAD request for the file instead.
-async function worksheetExists() {
+async function worksheetExists(file) {
   try {
-    const listing = await fetch(worksheetFolder(), { cache: "no-store" });
+    const listing = await fetch(worksheetFolder(file), { cache: "no-store" });
     if (listing.ok && (listing.headers.get("content-type") ?? "").includes("text/html")) {
       const page = new DOMParser().parseFromString(await listing.text(), "text/html");
       return [...page.querySelectorAll("a[href]")].some(
-        (link) => decodeURIComponent(link.getAttribute("href")).replace(/\/$/, "") === worksheetName(),
+        (link) => decodeURIComponent(link.getAttribute("href")).replace(/\/$/, "") === worksheetName(file),
       );
     }
   } catch {
     // Fall through to the HEAD request.
   }
   try {
-    return (await fetch(worksheetUrl(), { method: "HEAD", cache: "no-store" })).ok;
+    return (await fetch(worksheetUrl(file), { method: "HEAD", cache: "no-store" })).ok;
   } catch {
     return false;
   }
 }
-async function openWorksheet() {
-  worksheet = { status: "checking" };
+async function openWorksheet(index) {
+  worksheet = { status: "checking", index };
   render();
-  const found = canProbeWorksheets() ? await worksheetExists() : true;
-  worksheet = { status: found ? "open" : "missing" };
+  const file = worksheetFiles()[index];
+  const found = canProbeWorksheets() ? await worksheetExists(file) : true;
+  worksheet = { status: found ? "open" : "missing", index };
   render();
 }
-function worksheetPanel() {
-  if (!lesson.worksheet) return null;
-  const url = worksheetUrl();
-  const { status } = worksheet;
-  const credit = lesson.credit ? el("p", { class: "source", text: `Credit: ${lesson.credit.author}, ${lesson.credit.source}` }) : null;
-  const parts = [el("h3", { class: "block-title", text: "Worksheet" })];
+// One worksheet: its file name and Open button, or its viewer, then its credit line.
+function worksheetEntry(index) {
+  const file = worksheetFiles()[index];
+  const url = worksheetUrl(file);
+  const name = worksheetName(file);
+  const { status } = worksheet.index === index ? worksheet : { status: "closed" };
+  const credit = worksheetCredit(index);
+  const parts = [];
   if (status === "open") {
     parts.push(
       el(
         "div",
         { class: "worksheet-bar" },
         el("a", { class: "btn", href: url, target: "_blank", rel: "noopener", text: "Open in new tab" }),
-        el("a", { class: "btn", href: url, download: worksheetName(), text: "Download" }),
-        button("Close worksheet", "worksheet", () => ((worksheet = { status: "closed" }), render())),
+        el("a", { class: "btn", href: url, download: name, text: "Download" }),
+        button("Close worksheet", `worksheet-${index}`, () => ((worksheet = { status: "closed", index }), render())),
       ),
-      el("iframe", { class: "worksheet-frame", src: url, title: `Worksheet: ${worksheetName()}` }),
+      el("iframe", { class: "worksheet-frame", src: url, title: `Worksheet: ${name}` }),
     );
   } else if (status === "missing") {
     parts.push(el("p", { class: "worksheet-note", text: "The worksheet isn't included in the online version." }));
   } else {
     parts.push(
-      el("p", { class: "worksheet-name", text: worksheetName() }),
-      el("button", { type: "button", class: "btn", "data-key": "worksheet", disabled: status === "checking", onclick: openWorksheet }, "Open worksheet"),
+      el("p", { class: "worksheet-name", text: name }),
+      el("button", { type: "button", class: "btn", "data-key": `worksheet-${index}`, disabled: status === "checking", onclick: () => openWorksheet(index) }, "Open worksheet"),
     );
   }
-  parts.push(credit);
-  return el("section", { class: "block worksheet" }, ...parts);
+  if (credit) parts.push(el("p", { class: "source", text: `Credit: ${credit.author}, ${credit.source}` }));
+  return parts;
+}
+function worksheetPanel() {
+  const files = worksheetFiles();
+  if (files.length === 0) return null;
+  if (files.length === 1) return el("section", { class: "block worksheet" }, el("h3", { class: "block-title", text: "Worksheet" }), ...worksheetEntry(0));
+  return el(
+    "section",
+    { class: "block worksheet" },
+    el("h3", { class: "block-title", text: "Worksheets" }),
+    ...files.map((file, index) => el("div", { class: "worksheet-entry" }, ...worksheetEntry(index))),
+  );
 }
 function renderLesson() {
   const chapters = lesson.chapters;
