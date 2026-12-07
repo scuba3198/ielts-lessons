@@ -1,6 +1,11 @@
 {
   "title": "True / False / Not Given and Yes / No / Not Given",
   "part": "Reading Lesson 3",
+  "worksheet": "IELTS-Simon-Worksheets-full/04 Reading/Reading, lesson 3 - Practice exercise.pdf",
+  "credit": {
+    "author": "Simon",
+    "source": "IELTS-Simon's video course"
+  },
   "passages": {
     "sanitation": "Paragraph 1: The first sanitation systems were built in the prehistoric Middle East, in the south-east of the modern country of Iran near Zabol. An inverted siphon system, along with glass covered clay pipes, was used for the first time in the palaces of Crete, Greece. It is still in working condition, after about 3000 years.\n\nParagraph 2: Higher population densities required more complex sewer collection and conveyance systems to maintain sanitary conditions in crowded cities. The ancient cities of Harappa and Mohenjo-daro of the Indus Valley civilisation constructed complex networks of brick-lined sewage drains from around 2600 BC and also had outdoor flush toilets connected to this network. The urban areas of the Indus Valley civilisation provided public and private baths, sewage was disposed through underground drains built with precisely laid bricks, and a sophisticated water management system with numerous reservoirs was established.\n\nParagraph 3: Roman towns and garrisons in the United Kingdom between 46 BC and 400 AD had complex sewer networks sometimes constructed out of hollowed-out elm logs, which were shaped so that they butted together with the down-stream pipe providing a socket for the upstream pipe.\n\nParagraph 4: In some cities, including Rome, Istanbul (Constantinople) and Fustat, networked ancient sewer systems continue to function today as collection systems for those cities' modernised sewer systems. Instead of flowing to a river or the sea, the pipes have been re-routed to modern sewer treatment facilities.\n\nParagraph 5: This basic system remained in place with little positive change, until the 16th century, when Sir John Harington invented the first flush toilet as a device for Queen Elizabeth I (his godmother) that released wastes into cesspools. Despite this innovation, most cities did not have a functioning sewer system before the Industrial era, relying instead on nearby rivers or occasional rain showers to wash away the sewage from the streets.\n\nParagraph 6: The prevailing system was sufficient for the needs of early cities with few occupants, but the tremendous growth of cities during the Industrial Revolution quickly led to terribly over-polluted streets, which acted as a constant source for the outbreak of disease. As recently as the late 19th century sewerage systems in some parts of the highly industrialised United Kingdom were so inadequate that water-borne diseases such as cholera and typhoid remained a risk.\n\nParagraph 7: The first comprehensive sewer system was built in Hamburg, Germany in the mid-19th century, and the first such systems in the United States were built in the late 1850s in Chicago and Brooklyn. Initially these systems discharged sewage directly to surface waters without treatment. But as pollution of water bodies became a concern, cities attempted to treat the sewage before discharge. During the half-century around 1900, these public health interventions succeeded in drastically reducing the incidence of water-borne diseases among the urban population, and were an important cause in the increases of life expectancy experienced at the time.",
     "example-1": "While the same meaning could be conveyed through the roughly equivalent powerful tea, the fact is that English prefers to speak of tea in terms of being strong rather than in terms of being powerful.",
@@ -68,7 +73,8 @@
         "Paragraph 6: The prevailing system was sufficient for the needs of early cities with few occupants, but the tremendous growth of cities during the Industrial Revolution quickly led to terribly over-polluted streets, which acted as a constant source for the outbreak of disease. As recently as the late 19th century sewerage systems in some parts of the highly industrialised United Kingdom were so inadequate that water-borne diseases such as cholera and typhoid remained a risk.",
         "Paragraph 7: The first comprehensive sewer system was built in Hamburg, Germany in the mid-19th century, and the first such systems in the United States were built in the late 1850s in Chicago and Brooklyn. Initially these systems discharged sewage directly to surface waters without treatment. But as pollution of water bodies became a concern, cities attempted to treat the sewage before discharge. During the half-century around 1900, these public health interventions succeeded in drastically reducing the incidence of water-borne diseases among the urban population, and were an important cause in the increases of life expectancy experienced at the time."
       ],
-      "sampleAnswers": []
+      "sampleAnswers": [],
+      "source": "Page 1, passage \"The Development of Sanitation Systems\""
     },
     {
       "title": "Practice test analysis",
@@ -247,7 +253,8 @@
       "question": "Early sanitation systems became more intricate as city populations grew.",
       "answer": true,
       "explanation": "Paragraph 2: \"Higher population densities required more complex sewer collection and conveyance systems to maintain sanitary conditions in crowded cities.\" The early systems did become more complex as the cities grew, so the answer is true.",
-      "passage": "sanitation"
+      "passage": "sanitation",
+      "source": "Page 2, statement 1; answer on page 3"
     },
     {
       "type": "choice",
@@ -260,7 +267,8 @@
       ],
       "answer": 2,
       "explanation": "Paragraph 2 describes the Indus Valley: \"a sophisticated water management system with numerous reservoirs was established.\" It says nothing about today, and paragraph 3 moves on to Roman towns. The answer is not given.",
-      "passage": "sanitation"
+      "passage": "sanitation",
+      "source": "Page 2, statement 2; answer on page 3"
     },
     {
       "type": "gap-fill",
@@ -273,6 +281,15 @@
       "passage": "sanitation"
     },
     {
+      "type": "true-false",
+      "group": "Sanitation exercise",
+      "question": "Some sewage networks built by the Romans in the UK were made out of wood.",
+      "answer": true,
+      "explanation": "Paragraph 3: \"complex sewer networks sometimes constructed out of hollowed-out elm logs.\" The answer on page 3 of the worksheet is true.",
+      "passage": "sanitation",
+      "source": "Page 2, statement 3; answer on page 3"
+    },
+    {
       "type": "choice",
       "group": "Sanitation exercise",
       "question": "Rome had the most developed of all ancient sanitation systems.",
@@ -283,7 +300,8 @@
       ],
       "answer": 2,
       "explanation": "Rome is only mentioned in paragraph 4 as one of the cities where ancient sewer systems still function. There is no comparison between Rome and other ancient systems, so the answer is not given.",
-      "passage": "sanitation"
+      "passage": "sanitation",
+      "source": "Page 2, statement 4; answer on page 3"
     },
     {
       "type": "choice",
@@ -296,7 +314,8 @@
       ],
       "answer": 1,
       "explanation": "Paragraph 5: \"most cities did not have a functioning sewer system before the Industrial era.\" The answer is false because it's the opposite.",
-      "passage": "sanitation"
+      "passage": "sanitation",
+      "source": "Page 2, statement 5; answer on page 3"
     },
     {
       "type": "true-false",
@@ -304,7 +323,8 @@
       "question": "Poor sanitation systems during the industrial era posed a significant health risk.",
       "answer": true,
       "explanation": "Paragraph 6: streets were \"a constant source for the outbreak of disease\", and sewerage systems were \"so inadequate that water-borne diseases such as cholera and typhoid remained a risk.\" Inadequate means poor, and the word risk comes at the end.",
-      "passage": "sanitation"
+      "passage": "sanitation",
+      "source": "Page 2, statement 6; answer on page 3"
     },
     {
       "type": "true-false",
@@ -312,7 +332,8 @@
       "question": "The world's first complete sewage network was constructed in the USA.",
       "answer": false,
       "explanation": "Paragraph 7: \"The first comprehensive sewer system was built in Hamburg, Germany in the mid-19th century.\" The USA is mentioned, but its systems came later. The answer is false.",
-      "passage": "sanitation"
+      "passage": "sanitation",
+      "source": "Page 2, statement 7; answer on page 3"
     }
   ]
 }
