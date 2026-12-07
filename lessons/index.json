@@ -8,5 +8,6 @@
   { "id": "reading-introduction", "module": "reading" },
   { "id": "reading-02-gap-fill", "module": "reading" },
   { "id": "reading-03-true-false-not-given", "module": "reading" },
-  { "id": "reading-04-paragraph-headings", "module": "reading" }
+  { "id": "reading-04-paragraph-headings", "module": "reading" },
+  { "id": "reading-05-which-paragraph", "module": "reading" }
 ]
