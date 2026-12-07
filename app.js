@@ -23,6 +23,7 @@ const dom = {
   modes: document.getElementById("modes"),
   modeButtons: [...document.querySelectorAll("[data-mode]")],
   scoring: document.getElementById("scoring"),
+  hint: document.getElementById("mode-hint"),
 };
 
 let lesson = null;
@@ -415,7 +416,26 @@ function move(delta) {
 
 const RENDERERS = { lesson: renderLesson, drill: renderDrill, practice: renderPractice };
 
+// One line under the header that says what the current mode is for and when to use the next one.
+function modeHint() {
+  const hasDrills = lesson.drills.length > 0;
+  if (route.mode === "lesson") {
+    return hasDrills
+      ? "Read the chapters, then press 2 to try the drills. A chapter that walks through an answer gives it away, so do the drills before you read it."
+      : "Read the chapters in order.";
+  }
+  if (route.mode === "drill") {
+    const timed = lesson.drills[route.index].type === undefined || lesson.drills[route.index].type === "countdown";
+    return timed
+      ? "Press Enter to start the timer, say your answer out loud, then press Enter to see the sample answer. Press 1 to go back to the lesson."
+      : "Choose or type your answer, then press Enter for the next question. Press 1 to go back to the lesson.";
+  }
+  return "Do this after the drills. Press Enter to show the answer, then the reason, then the full sentence.";
+}
+
 function render() {
+  dom.hint.textContent = modeHint();
+  dom.hint.hidden = false;
   const active = document.activeElement;
   const focusKey = active && dom.app.contains(active) ? active.dataset.key : undefined;
   for (const modeButton of dom.modeButtons) {
