@@ -13,5 +13,6 @@
   { "id": "reading-06-multiple-choice", "module": "reading" },
   { "id": "reading-07-matching-names", "module": "reading" },
   { "id": "reading-08-short-answers", "module": "reading" },
-  { "id": "reading-09-sentence-endings", "module": "reading" }
+  { "id": "reading-09-sentence-endings", "module": "reading" },
+  { "id": "reading-10-course-summary", "module": "reading" }
 ]

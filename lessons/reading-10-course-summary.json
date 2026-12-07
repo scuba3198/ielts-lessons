@@ -1,0 +1,162 @@
+{
+  "title": "IELTS Reading Course Summary",
+  "part": "Reading Lesson 10",
+  "chapters": [
+    {
+      "title": "Introduction",
+      "keyPoints": [
+        "This is a very quick summary of the whole video course for IELTS reading.",
+        "All of the reading lessons have been for both the academic and general tests. The question types in both tests are the same, and the advice on techniques is exactly the same for both.",
+        "There are small differences. The general test is mainly easier and has shorter passages.",
+        "If you have watched and studied the reading lessons, you should feel confident that you know exactly what to do in the reading test."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "The Keyword Technique",
+      "keyPoints": [
+        "The main technique is the keyword technique. It really does work.",
+        "It is a very simple idea: underline the main words in the question and search for those words or similar words in the passage.",
+        "Practice this method as much as you can before your test and you will get better at finding the answers."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Focus on Vocabulary",
+      "keyPoints": [
+        "IELTS reading is a vocabulary test. It tests your understanding of English vocabulary.",
+        "If you understand the words that you read, you should be able to get the right answer.",
+        "Always write down the key vocabulary from any reading test or exercise that you do.",
+        "As your vocabulary knowledge grows, you will find the test easier."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Mastering Question Types",
+      "keyPoints": [
+        "The course covers all nine question types. Make sure you are well prepared for each one, so that you do not waste time using a bad technique that does not work.",
+        "The first group of five is gap fill, true false not given, yes no not given, multiple choice, and short answer. The keyword technique works very well for these.",
+        "Take each question in order, use the keyword technique, and find the answers. There are a few other bits of advice, but mainly it is the normal keyword technique.",
+        "The second group of four is matching paragraph headings, matching paragraph information, matching names, and matching sentence endings. In other words, any matching question.",
+        "Matching questions are a bit more difficult. You have to use some other techniques as well as the keyword technique.",
+        "If you are not sure about these four, watch those videos again, because there are different suggestions and tips for doing them in an effective way."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Managing Time",
+      "keyPoints": [
+        "Most people find that time is a problem, but the solution is not faster reading or more skimming and scanning. Read at normal speed.",
+        "If you read too quickly, you will miss the answer and waste time.",
+        "Do not skim or scan unless you are searching for something very easy, like a number, a name or a distinctive word, maybe a technical word. Normally Simon would not recommend it.",
+        "You should be okay with time if you use the keyword technique well.",
+        "Miss any difficult questions and move on. Get to the end and do all 40 questions in the test, then go back to the questions that you missed. Get the easy questions done first.",
+        "Spend 20 minutes on each passage. Do not spend longer on any of them, because we do not know whether passage one, two or three will be the hardest.",
+        "Be strict with yourself with the timing. Make sure you get to the end and finish."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Consistent Practice",
+      "keyPoints": [
+        "Do lots of practice. Do the tests in the official Cambridge IELTS books, and keep practicing the techniques in the video and blog lessons.",
+        "When you are practicing, you should not always treat it as a test. Try going slowly and carefully through a test. You could even use a dictionary.",
+        "You do not need to do a full test. Just do sections. Work on certain question types slowly and carefully during the week, then maybe do a full practice test at the weekend.",
+        "It is easier to work on getting a high score first, then trying to get faster later.",
+        "Work on your techniques and your understanding of how to do the test first, and look at your speed later. You will get faster as you get better at the techniques."
+      ],
+      "sampleAnswers": []
+    }
+  ],
+  "drills": [
+    {
+      "type": "true-false",
+      "group": "The course",
+      "question": "The techniques for the academic test are different from the techniques for the general test.",
+      "answer": false,
+      "explanation": "The question types in both tests are the same, and my advice in terms of techniques is exactly the same for both of these tests."
+    },
+    {
+      "type": "true-false",
+      "group": "The course",
+      "question": "The general test is mainly easier and has shorter passages.",
+      "answer": true,
+      "explanation": "There are small differences. The general test mainly is easier and has shorter passages, but the techniques especially are the same."
+    },
+    {
+      "type": "choice",
+      "group": "Technique and vocabulary",
+      "question": "What is the main technique for the reading test?",
+      "options": ["The keyword technique", "Reading as fast as possible", "Skimming every passage"],
+      "answer": 0,
+      "explanation": "The keyword technique is about underlining the main words in the question and searching for those words or similar words in the passage."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Technique and vocabulary",
+      "question": "IELTS reading is a ____ test.",
+      "answers": ["vocabulary"],
+      "explanation": "I always tell my students that IELTS reading is testing your understanding of English vocabulary. Vocabulary is key to this test."
+    },
+    {
+      "type": "choice",
+      "group": "Question types",
+      "question": "How many question types does the course cover?",
+      "options": ["Seven", "Nine", "Eleven"],
+      "answer": 1,
+      "explanation": "I've covered all nine question types in the lessons on this course."
+    },
+    {
+      "type": "choice",
+      "group": "Question types",
+      "question": "Which question type needs other techniques as well as the keyword technique?",
+      "options": ["Gap fill", "Multiple choice", "Matching paragraph headings"],
+      "answer": 2,
+      "explanation": "Matching paragraph headings, matching paragraph information, matching names and matching sentence endings, in other words any matching question, become a bit more difficult. We have to use some other techniques as well as the keyword technique."
+    },
+    {
+      "type": "choice",
+      "group": "Managing time",
+      "question": "When can you skim or scan?",
+      "options": ["Always, to save time", "When you are searching for a number, a name or a distinctive word", "Never, in any situation"],
+      "answer": 1,
+      "explanation": "Don't skim or scan unless you're searching for something very easy like a number, a name or a distinctive word. If you're searching for those, you can skim quickly or even scan the text to find it."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Managing time",
+      "question": "Spend ____ minutes on each passage.",
+      "answers": ["20", "twenty"],
+      "explanation": "Spend 20 minutes for each passage. Don't spend longer on any of them."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Managing time",
+      "question": "Do all ____ questions in the test and then go back to the questions that you missed.",
+      "answers": ["40", "forty"],
+      "explanation": "Miss any difficult questions. Move on. Get to the end. Do all 40 questions in the test and then go back to the questions that you missed."
+    },
+    {
+      "type": "true-false",
+      "group": "Practice",
+      "question": "When you practice, you should always treat it as a test.",
+      "answer": false,
+      "explanation": "When you're practicing, you shouldn't always treat it as a test. Try going slowly and carefully through a test. You could even use a dictionary."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Practice",
+      "question": "Do the tests in the official ____ IELTS books.",
+      "answers": ["Cambridge"],
+      "explanation": "Do the tests in the official Cambridge IELTS books."
+    },
+    {
+      "type": "choice",
+      "group": "Practice",
+      "question": "What should you work on first?",
+      "options": ["Your speed", "Your techniques and your understanding of how to do the test", "Memorizing the passages"],
+      "answer": 1,
+      "explanation": "Work on your techniques, your understanding of how to do the test first, and look at your speed later. You will get faster as you get better at the techniques."
+    }
+  ]
+}
