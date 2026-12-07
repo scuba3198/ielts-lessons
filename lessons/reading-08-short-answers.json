@@ -1,0 +1,131 @@
+{
+  "title": "Short Answer Questions",
+  "part": "Reading Lesson 8",
+  "worksheet": "IELTS-Simon-Worksheets-full/04 Reading/Reading, lesson 8 - 'Short answers' worksheet.pdf",
+  "credit": {
+    "author": "Simon",
+    "source": "IELTS-Simon's video course"
+  },
+  "passages": {
+    "humour": "Understanding Humour\n\nMany theories exist about what humour is and what social function it serves. The prevailing types of theories attempting to account for the existence of humour include psychological theories, the vast majority of which consider humour-induced behaviour to be very healthy; spiritual theories, which may, for instance, consider humour to be a \"gift from God\"; and theories which consider humour to be an unexplainable mystery, very much like a mystical experience.\n\nThe benign-violation theory, endorsed by Peter McGraw, attempts to explain humour's existence. The theory says 'humour only occurs when something seems wrong, unsettling, or threatening, but simultaneously seems okay, acceptable or safe'. Humour can be used as a method to easily engage in conversation by taking away that awkward, uncomfortable, or uneasy feeling of social interactions. Others claim that humour cannot or should not be explained. Author E.B. White once said, \"Humour can be dissected as a frog can, but the thing dies in the process and the innards are discouraging to any but the pure scientific mind.\"\n\nAs with any art form, the acceptance of a particular style or incidence of humour depends on sociological factors and varies from person to person. Throughout history, comedy has been used as a form of entertainment all over the world, whether in the courts of the Western kings or the villages of the Far East. Both a social etiquette and a certain intelligence can be displayed through forms of wit and sarcasm."
+  },
+  "chapters": [
+    {
+      "title": "Introduction to short answers",
+      "keyPoints": [
+        "Simon considers there to be nine types of question in the reading test. This lesson covers short answer questions, and the next covers matching sentence endings.",
+        "This is a quick lesson because short answer questions are quite easy. You are just giving an answer to a question, the most normal type of question you could expect.",
+        "Use the same technique as always, the keyword technique. Lesson two explains it in detail, and it is used in every lesson.",
+        "Print the worksheet and try the test first, then follow through the answers in the video."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Solving the first question",
+      "keyPoints": [
+        "First look at the title of the passage, \"Understanding humor\". The passage is about humor, funny things. Do not read the whole passage. Go straight to the first question.",
+        "Short answer questions want one word for each answer. There are only two questions and both are quite easy.",
+        "Question one asks which group of theories about humor describe it as being good for us. Underline the keywords: group of theories about humor, and good for us.",
+        "Read at normal speed from the beginning, not skimming and scanning, until you find a group of theories that are good for us.",
+        "\"Prevailing types of theories\" means the same as group of theories. Psychological theories consider humor-induced behavior to be very healthy, and very healthy can mean good for you.",
+        "Spiritual theories, a gift from God, and the unexplainable mystery do not mean it is good for you. The answer is psychological.",
+        "You are only allowed one word. If you write two words, for example psychological theories, your answer will be marked wrong. You must follow the instructions."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Solving the second question",
+      "keyPoints": [
+        "Question two asks what function comedy had in the royal courts of the past. Underline the keywords: function of comedy, and royal courts of the past.",
+        "There is nothing in paragraph two, so go on to paragraph three.",
+        "\"Throughout history\" means the same as in the past. \"The courts of the western kings\" means the same as in royal courts. That is where the answer is.",
+        "Always check back to the question to make sure you know what you are looking for. We have found the royal courts and the past, but we are looking for the function of comedy.",
+        "The passage says comedy has been used as a form of entertainment, so the function is a form of entertainment.",
+        "You are only allowed one word, so the answer is entertainment."
+      ],
+      "sampleAnswers": []
+    },
+    {
+      "title": "Review and conclusion",
+      "keyPoints": [
+        "We used the keyword technique as usual. We found the answers by reading the passage at normal speed, in order, looking for the keywords, and being careful to choose one word only.",
+        "It is an easy type of question, and it is not very common either, so you will not see it as much as some of the other types.",
+        "Keyword table, question one: \"group of theories about humor\" matches \"types of theories about humor\", and \"good for us\" matches \"very healthy\".",
+        "Keyword table, question two: \"what function did comedy have\" matches \"comedy has been used as\", \"royal courts\" matches \"courts of the western kings\", and \"of the past\" matches \"throughout history\".",
+        "Simon makes a keyword table after practicing any IELTS reading test because it helps you to focus on how it is all about finding vocabulary to get the correct answers.",
+        "The next lesson is the last IELTS reading lesson, about matching sentence endings questions."
+      ],
+      "sampleAnswers": []
+    }
+  ],
+  "drills": [
+    {
+      "type": "choice",
+      "group": "Short answer questions",
+      "question": "How many types of question does Simon consider there to be in the reading test?",
+      "options": ["Seven", "Nine", "Eleven"],
+      "answer": 1,
+      "explanation": "I consider there to be nine types of question in the reading test."
+    },
+    {
+      "type": "true-false",
+      "group": "Short answer questions",
+      "question": "Short answer questions are quite difficult.",
+      "answer": false,
+      "explanation": "This is a quick lesson because I consider this type of question to be quite easy. We're just giving an answer to a question."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Short answer questions",
+      "question": "The technique used to find any answer in the reading test is called the ____ technique.",
+      "answers": ["keyword"],
+      "explanation": "I call it the keyword technique. This is what we really use to find any answer in the reading test."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Short answer questions",
+      "question": "The first thing to do is look at the ____ of the passage.",
+      "answers": ["title"],
+      "explanation": "The first thing we always do is look at the title of the passage. Then we don't read the whole passage. We go straight to the first question."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Question 1",
+      "question": "In the passage, \"very healthy\" can mean ____ for you.",
+      "answers": ["good"],
+      "explanation": "Very healthy can mean good for you."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Question 1",
+      "question": "1. Which group of theories about humour describe it as being good for us? ____",
+      "answers": ["psychological"],
+      "explanation": "The group of theories was the types, and good for us was very healthy, so the answer is psychological. We're only allowed one word.",
+      "passage": "humour",
+      "source": "Questions 1 and 2, question 1"
+    },
+    {
+      "type": "true-false",
+      "group": "Question 1",
+      "question": "\"Psychological theories\" is a correct answer when the question asks for one word only.",
+      "answer": false,
+      "explanation": "If you write two words, for example psychological theories, your answer will be marked wrong. You must follow the instructions and put one word only."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Question 2",
+      "question": "\"Throughout history\" means the same as in the ____.",
+      "answers": ["past"],
+      "explanation": "Throughout history means the same as in the past."
+    },
+    {
+      "type": "gap-fill",
+      "group": "Question 2",
+      "question": "2. What function did comedy have in the royal courts of the past? ____",
+      "answers": ["entertainment"],
+      "explanation": "Comedy has been used as a form of entertainment, so the function is a form of entertainment. We're only allowed one word, so the answer is entertainment.",
+      "passage": "humour",
+      "source": "Questions 1 and 2, question 2"
+    }
+  ]
+}
