@@ -888,33 +888,44 @@ a.row:hover .row-name {
   }
 
   .rail {
-    padding: 0;
-    overflow: auto hidden;
+    padding: 0.5rem var(--pad);
+    overflow: visible;
     border-right: 0;
     border-bottom: 1px solid var(--rule-strong);
   }
 
   .rail ol {
     display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
   }
 
   .rail li + li {
     border-top: 0;
-    border-left: 1px solid var(--rule);
   }
 
   .rail-item {
-    flex: none;
+    justify-content: center;
     align-items: center;
+    width: 44px;
     min-height: 44px;
-    padding: 0.4em 0.9em;
-    border-left: 0;
-    border-bottom: 4px solid transparent;
-    white-space: nowrap;
+    padding: 0;
+    border: 2px solid var(--rule-strong);
+    border-radius: 2px;
+  }
+
+  .rail-title {
+    display: none;
   }
 
   .rail-item[aria-current="true"] {
-    border-bottom-color: var(--accent);
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--paper);
+  }
+
+  .rail-item[aria-current="true"] .rail-num {
+    color: var(--paper);
   }
 
   .pager {
