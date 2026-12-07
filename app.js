@@ -496,7 +496,7 @@ function viewSection(chapter) {
 
 // A discreet line naming the worksheet section an item was copied from. Nothing shows without a source.
 function sourceNote(item) {
-  return item.source ? el("p", { class: "source", text: `From ${lesson.worksheet}, ${item.source}` }) : null;
+  return item.source ? el("p", { class: "source", text: `From ${worksheetName()}, ${item.source}` }) : null;
 }
 
 // Worksheet PDFs live in worksheets/<Module>/. A local server can list a folder, so the page checks there first.
@@ -504,18 +504,29 @@ function sourceNote(item) {
 function canProbeWorksheets() {
   return ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
 }
+// A bare file name lives in worksheets/<Module>/. A name with a slash is a path from worksheets/, such as
+// "IELTS-Simon-Worksheets-full/04 Reading/file.pdf", so a collection folder works without moving its files.
+function worksheetParts() {
+  return lesson.worksheet.includes("/") ? lesson.worksheet.split("/") : [lessonModule, lesson.worksheet];
+}
+function worksheetName() {
+  return worksheetParts().at(-1);
+}
+function worksheetFolder() {
+  return `worksheets/${worksheetParts().slice(0, -1).map(encodeURIComponent).join("/")}/`;
+}
 function worksheetUrl() {
-  return `worksheets/${lessonModule}/${encodeURIComponent(lesson.worksheet)}`;
+  return worksheetFolder() + encodeURIComponent(worksheetName());
 }
 // Ask the folder listing first, because a request for a missing file puts a 404 in the console.
 // A server with no listing gets a HEAD request for the file instead.
 async function worksheetExists() {
   try {
-    const listing = await fetch(`worksheets/${lessonModule}/`, { cache: "no-store" });
+    const listing = await fetch(worksheetFolder(), { cache: "no-store" });
     if (listing.ok && (listing.headers.get("content-type") ?? "").includes("text/html")) {
       const page = new DOMParser().parseFromString(await listing.text(), "text/html");
       return [...page.querySelectorAll("a[href]")].some(
-        (link) => decodeURIComponent(link.getAttribute("href")).replace(/\/$/, "") === lesson.worksheet,
+        (link) => decodeURIComponent(link.getAttribute("href")).replace(/\/$/, "") === worksheetName(),
       );
     }
   } catch {
@@ -546,16 +557,16 @@ function worksheetPanel() {
         "div",
         { class: "worksheet-bar" },
         el("a", { class: "btn", href: url, target: "_blank", rel: "noopener", text: "Open in new tab" }),
-        el("a", { class: "btn", href: url, download: lesson.worksheet, text: "Download" }),
+        el("a", { class: "btn", href: url, download: worksheetName(), text: "Download" }),
         button("Close worksheet", "worksheet", () => ((worksheet = { status: "closed" }), render())),
       ),
-      el("iframe", { class: "worksheet-frame", src: url, title: `Worksheet: ${lesson.worksheet}` }),
+      el("iframe", { class: "worksheet-frame", src: url, title: `Worksheet: ${worksheetName()}` }),
     );
   } else if (status === "missing") {
     parts.push(el("p", { class: "worksheet-note", text: "The worksheet isn't included in the online version." }));
   } else {
     parts.push(
-      el("p", { class: "worksheet-name", text: lesson.worksheet }),
+      el("p", { class: "worksheet-name", text: worksheetName() }),
       el("button", { type: "button", class: "btn", "data-key": "worksheet", disabled: status === "checking", onclick: openWorksheet }, "Open worksheet"),
     );
   }
