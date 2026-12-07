@@ -132,6 +132,7 @@ function validateLesson(data, source) {
       check(isText(chapter.title), `${at}.title`, text);
       check(chapter.summary === undefined || isText(chapter.summary), `${at}.summary`, `${text}, or leave it out`);
       checkSource(chapter, at);
+      check(chapter.spoiler === undefined || typeof chapter.spoiler === "boolean", `${at}.spoiler`, "must be true or false, or left out");
       if (!Array.isArray(chapter.keyPoints) || chapter.keyPoints.length === 0) {
         check(false, `${at}.keyPoints`, "must be an array with at least one string");
       } else {
@@ -421,7 +422,7 @@ function modeHint() {
   const hasDrills = lesson.drills.length > 0;
   if (route.mode === "lesson") {
     return hasDrills
-      ? "Read the chapters, then press 2 to try the drills. A chapter that walks through an answer gives it away, so do the drills before you read it."
+      ? "Read the chapters, then press 2 to try the drills. A chapter that gives away answers stays hidden until you choose to show it."
       : "Read the chapters in order.";
   }
   if (route.mode === "drill") {
@@ -640,6 +641,26 @@ function worksheetPanel() {
     ...files.map((file, index) => el("div", { class: "worksheet-entry" }, ...worksheetEntry(index))),
   );
 }
+// Chapters marked "spoiler" give away drill answers, so they stay hidden until the student opens them.
+const openedSpoilers = new Set();
+
+function spoilerGate(index) {
+  return el(
+    "div",
+    { class: "spoiler-gate" },
+    el("p", { class: "spoiler-text", text: "This chapter gives away the answers. Try the drills first, then come back to check your work." }),
+    el(
+      "div",
+      { class: "spoiler-actions" },
+      button("Go to drills", "spoiler-drills", () => switchMode("drill"), { primary: true }),
+      button("Show this chapter", "spoiler-show", () => {
+        openedSpoilers.add(index);
+        render();
+      }),
+    ),
+  );
+}
+
 function renderLesson() {
   const chapters = lesson.chapters;
   const index = route.index;
@@ -672,14 +693,19 @@ function renderLesson() {
     ),
   );
 
+  const gated = chapter.spoiler === true && lesson.drills.length > 0 && !openedSpoilers.has(index);
   const body = el(
     "div",
     { class: "lesson-body" },
     el("p", { class: "eyebrow", text: `Chapter ${index + 1}` }),
     el("h2", { class: "chapter-title", text: chapter.title }),
-    chapter.summary ? el("p", { class: "summary", text: chapter.summary }) : null,
-    sourceNote(chapter),
-    viewSection(chapter),
+    ...(gated
+      ? [spoilerGate(index)]
+      : [
+          chapter.summary ? el("p", { class: "summary", text: chapter.summary }) : null,
+          sourceNote(chapter),
+          viewSection(chapter),
+        ]),
     worksheetPanel(),
   );
 

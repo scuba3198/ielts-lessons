@@ -167,6 +167,7 @@ Whenever you add a lesson, find its worksheet by content, not by file name.
 | Field | Rule |
 | --- | --- |
 | `chapters` | At least one. The array order is the order on screen. |
+| `chapters[].spoiler` | Optional. Set it to `true` on a chapter that gives away drill answers, such as a walk through the worksheet questions. The chapter shows a notice with **Go to drills** and **Show this chapter** instead of its summary and key points, until the student opens it. It has no effect in a lesson with no drills. |
 | `chapters[].sampleAnswers` | Required. Use `[]` when the chapter has none. |
 | `chapters[].criteria` | Optional. Add it to the chapter that teaches the scoring system. At least one item when present. `weight` is a percentage. The Scoring button and view appear only when a chapter has criteria. |
 | `drills` | Required. Use `[]` for no drills. The site hides Drill mode when the array is empty. |

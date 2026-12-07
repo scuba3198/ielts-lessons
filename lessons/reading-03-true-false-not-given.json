@@ -40,6 +40,7 @@
     },
     {
       "title": "Worked examples",
+      "spoiler": true,
       "summary": "Five short examples, one for each kind of answer. Each time: underline keywords in the statement, find them in the passage, then compare the two.",
       "keyPoints": [
         "TRUE. Statement: It is possible but not normal to say powerful tea. Passage: \"While the same meaning could be conveyed through the roughly equivalent powerful tea, the fact is that English prefers to speak of tea in terms of being strong rather than in terms of being powerful.\" Could be conveyed means possible, and English prefers strong, so powerful tea is not normal. The answer is true.",
@@ -78,6 +79,7 @@
     },
     {
       "title": "Practice test analysis",
+      "spoiler": true,
       "summary": "Now find each answer in the passage. Sanitation is about dealing with waste water in a place. Read the title, go straight to the first question, underline keywords, then read the passage at normal speed.",
       "keyPoints": [
         "Statement 1: Early sanitation systems became more intricate as city populations grew. Paragraph 2 says: \"Higher population densities required more complex sewer collection and conveyance systems... in crowded cities.\" Intricate means complex, so the answer is TRUE.",

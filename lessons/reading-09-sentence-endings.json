@@ -33,6 +33,7 @@
     },
     {
       "title": "Solving question one",
+      "spoiler": true,
       "keyPoints": [
         "The answers should be in order in the passage, so if possible start with question one. If it is too difficult, you can miss it and go to question two.",
         "The sentence beginning is \"The Rorschach test is often used by psychologists to\". The test is the topic of the whole article, so the more important keywords are \"often used by psychologists\". What is it used to do?",
@@ -45,6 +46,7 @@
     },
     {
       "title": "Solving question two",
+      "spoiler": true,
       "keyPoints": [
         "Underline keywords in the question: \"The test is based on the belief that people will\". What belief is it based on?",
         "The answer is near the bottom of the paragraph. \"The underlying assumption\" means the belief.",
@@ -57,6 +59,7 @@
     },
     {
       "title": "Solving question three",
+      "spoiler": true,
       "keyPoints": [
         "Underline keywords in the question: \"Rorschach's original aim was not to assess personality, but to\".",
         "Further on in the passage, Rorschach never intended the inkblots to be used as a general personality test. \"Never intended\" is the same as his original aim was not.",
@@ -67,6 +70,7 @@
     },
     {
       "title": "Review and conclusion",
+      "spoiler": true,
       "keyPoints": [
         "Step one: underline the keywords in the sentence endings. Then start with question one.",
         "Underline keywords in the question, read the passage at normal speed, and underline keywords that you find.",
